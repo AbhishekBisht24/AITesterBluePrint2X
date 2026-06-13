@@ -1,0 +1,193 @@
+{
+  "name": "AI_2X_03_QA_JIRA_AI_Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -368,
+        -32
+      ],
+      "id": "23ff6a41-6f31-4dcc-989a-c2dce7535ee5",
+      "name": "When chat message received",
+      "webhookId": "d6fdd0ab-ce74-4c3c-a686-7749dafd6cb7"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "you are a helpful assistant, use the tool to create the bug."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -160,
+        -32
+      ],
+      "id": "810b2b5e-59dc-458c-a957-3b9bab5c6979",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": "openai/gpt-oss-120b",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGroq",
+      "typeVersion": 1,
+      "position": [
+        -272,
+        176
+      ],
+      "id": "4bef14a8-0127-4248-b88a-9fb7350f4583",
+      "name": "LLM Brain",
+      "credentials": {
+        "groqApi": {
+          "id": "4MNIrwUhHC0QAZh7",
+          "name": "Groq n8n"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 3
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        -160,
+        176
+      ],
+      "id": "65dc3d5a-2e99-4d8e-9cde-831bce627522",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        432,
+        112
+      ],
+      "id": "aae26788-aee3-4421-a312-7f9eb548503c",
+      "name": "Ollama Chat Model",
+      "credentials": {
+        "ollamaApi": {
+          "id": "TQrOdAoFWXAp7NHF",
+          "name": "Ollama account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "project": {
+          "__rl": true,
+          "value": "10001",
+          "mode": "list",
+          "cachedResultName": "QA Activities1"
+        },
+        "issueType": {
+          "__rl": true,
+          "value": "10010",
+          "mode": "list",
+          "cachedResultName": "Bug"
+        },
+        "summary": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Summary', ``, 'string') }}",
+        "additionalFields": {
+          "description": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('Description', ``, 'string') }}"
+        }
+      },
+      "type": "n8n-nodes-base.jiraTool",
+      "typeVersion": 1,
+      "position": [
+        48,
+        224
+      ],
+      "id": "0d9b8e90-7462-43da-9a8f-8967fe42960e",
+      "name": "Create an issue in Jira Software",
+      "credentials": {
+        "jiraSoftwareCloudApi": {
+          "id": "fkaqXDxmCPhJcZZC",
+          "name": "Jira SW Cloud account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "LLM Brain": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ollama Chat Model": {
+      "ai_languageModel": [
+        []
+      ]
+    },
+    "Create an issue in Jira Software": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "82071def-1467-4fb6-9f61-548881630ae4",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "b88432a7ca08d3d9de5b10231f2fb0143099cfae4e491cac3363970960bcef5d"
+  },
+  "nodeGroups": [],
+  "id": "VWPdemAlNYy1db7h",
+  "tags": [
+    {
+      "updatedAt": "2026-06-13T14:47:31.140Z",
+      "createdAt": "2026-06-13T14:47:31.140Z",
+      "id": "rI5QGJN6OFODCbRz",
+      "name": "AI2X"
+    }
+  ]
+}

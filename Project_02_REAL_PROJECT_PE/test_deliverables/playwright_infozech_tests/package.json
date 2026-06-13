@@ -1,0 +1,13 @@
+{
+  "name": "playwright_infozech_tests",
+  "version": "1.0.0",
+  "description": "Infozech Login Automation Tests",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.1"
+  }
+}

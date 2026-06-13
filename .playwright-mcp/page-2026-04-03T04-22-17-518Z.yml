@@ -1,0 +1,141 @@
+- generic [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e11]:
+      - generic [ref=e15]:
+        - heading [level=1]
+      - generic [ref=e19]:
+        - button [ref=e29] [cursor=pointer]
+        - button [ref=e33] [cursor=pointer]
+        - generic [ref=e34]:
+          - generic [ref=e48] [cursor=pointer]: Admin MIDC
+          - text: 
+    - generic [ref=e51]:
+      - menu [ref=e57]:
+        - menuitem "Account Overview" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]: "*"
+          - text: Account Overview
+        - menuitem "Dashboard" [ref=e60] [cursor=pointer]: Dashboard
+        - menuitem "Users Details" [ref=e62] [cursor=pointer]
+        - menuitem "Site Information" [ref=e63] [cursor=pointer]
+        - menuitem "Asset Mgmt" [ref=e64] [cursor=pointer]: Asset Mgmt
+        - menuitem "Asset Movement" [ref=e66] [cursor=pointer]: Asset Movement
+        - menuitem "Settings/ Configure" [ref=e68] [cursor=pointer]: Settings/ Configure
+        - text: ☁    € +   
+      - generic [ref=e187]:
+        - generic [ref=e191]:
+          - button "Home" [ref=e192] [cursor=pointer]
+          - button "/ Site Category" [ref=e193] [cursor=pointer]
+        - generic [ref=e194]:
+          - heading "Select Category" [level=4] [ref=e196]
+          - list [ref=e200]:
+            - listitem [ref=e201]:
+              - button "Scrap" [ref=e207] [cursor=pointer]:
+                - heading "Scrap" [level=4] [ref=e208]
+            - listitem [ref=e209]:
+              - button "Service Center" [ref=e215] [cursor=pointer]:
+                - heading "Service Center" [level=4] [ref=e216]
+            - listitem [ref=e217]:
+              - button "Site" [active] [ref=e223] [cursor=pointer]:
+                - heading "Site" [level=4] [ref=e224]
+            - listitem [ref=e225]:
+              - button "Virtual data" [ref=e231] [cursor=pointer]:
+                - heading "Virtual data" [level=4] [ref=e232]
+            - listitem [ref=e233]:
+              - button "Warehouse" [ref=e239] [cursor=pointer]:
+                - heading "Warehouse" [level=4] [ref=e240]
+  - generic [ref=e246]:
+    - generic [ref=e249]:
+      - generic [ref=e251]:
+        - generic [ref=e254]:
+          - button "Home" [ref=e255] [cursor=pointer]
+          - button "/ Select Category" [ref=e256] [cursor=pointer]
+          - button "/ Site Information" [ref=e257] [cursor=pointer]
+        - generic [ref=e259]:
+          - button "Search Filters" [ref=e261] [cursor=pointer]:
+            - generic [ref=e262]: 
+            - text: Search Filters
+          - button "Add Site" [ref=e264] [cursor=pointer]:
+            - generic [ref=e265]: 
+            - text: Add Site
+          - button "Export" [ref=e269] [cursor=pointer]:
+            - generic [ref=e270]: 
+            - text: Export
+          - button "Import" [ref=e274] [cursor=pointer]:
+            - generic [ref=e275]: 
+            - text: Import
+      - generic [ref=e277]:
+        - button: 
+        - text:  
+    - generic [ref=e284]:
+      - generic [ref=e285]:
+        - generic [ref=e286]: "Total Sites: 3811"
+        - generic [ref=e289]:
+          - button "First page":
+            - generic: 
+          - button "Previous page":
+            - generic: 
+          - text: 1 to 0 of 3811
+          - button "Next page" [ref=e290] [cursor=pointer]:
+            - generic [ref=e291]: 
+          - button "Next page" [ref=e292] [cursor=pointer]:
+            - generic [ref=e293]: 
+      - grid [ref=e298]:
+        - rowgroup [ref=e299]:
+          - row "sort Site ID sort Site Name sort Site Code sort Status sort Power Model sort Site Owner sort Power Vendor sort O&M Vendor sort No. Of Operators sort No. Of Users sort OPCO Site ID sort Operator Name Action Column selector" [ref=e300]:
+            - columnheader "sort Site ID" [ref=e301]:
+              - button "sort Site ID" [ref=e303] [cursor=pointer]:
+                - generic [ref=e304]: Site ID
+                - img [ref=e305]
+            - columnheader "sort Site Name" [ref=e309]:
+              - button "sort Site Name" [ref=e311] [cursor=pointer]:
+                - generic [ref=e312]: Site Name
+                - img [ref=e313]
+            - columnheader "sort Site Code" [ref=e317]:
+              - button "sort Site Code" [ref=e319] [cursor=pointer]:
+                - generic [ref=e320]: Site Code
+                - img [ref=e321]
+            - columnheader "sort Status" [ref=e325]:
+              - button "sort Status" [ref=e327] [cursor=pointer]:
+                - generic [ref=e328]: Status
+                - img [ref=e329]
+            - columnheader "sort Power Model" [ref=e333]:
+              - button "sort Power Model" [ref=e335] [cursor=pointer]:
+                - generic [ref=e336]: Power Model
+                - img [ref=e337]
+            - columnheader "sort Site Owner" [ref=e341]:
+              - button "sort Site Owner" [ref=e343] [cursor=pointer]:
+                - generic [ref=e344]: Site Owner
+                - img [ref=e345]
+            - columnheader "sort Power Vendor" [ref=e349]:
+              - button "sort Power Vendor" [ref=e351] [cursor=pointer]:
+                - generic [ref=e352]: Power Vendor
+                - img [ref=e353]
+            - columnheader "sort O&M Vendor" [ref=e357]:
+              - button "sort O&M Vendor" [ref=e359] [cursor=pointer]:
+                - generic [ref=e360]: O&M Vendor
+                - img [ref=e361]
+            - columnheader "sort No. Of Operators" [ref=e365]:
+              - button "sort No. Of Operators" [ref=e367] [cursor=pointer]:
+                - generic [ref=e368]: No. Of Operators
+                - img [ref=e369]
+            - columnheader "sort No. Of Users" [ref=e373]:
+              - button "sort No. Of Users" [ref=e375] [cursor=pointer]:
+                - generic [ref=e376]: No. Of Users
+                - img [ref=e377]
+            - columnheader "sort OPCO Site ID" [ref=e381]:
+              - button "sort OPCO Site ID" [ref=e383] [cursor=pointer]:
+                - generic [ref=e384]: OPCO Site ID
+                - img [ref=e385]
+            - columnheader "sort Operator Name" [ref=e389]:
+              - button "sort Operator Name" [ref=e391] [cursor=pointer]:
+                - generic [ref=e392]: Operator Name
+                - img [ref=e393]
+            - columnheader "Action" [ref=e397]:
+              - generic "Action" [ref=e399]:
+                - generic [ref=e400]: Action
+            - columnheader "Column selector" [ref=e401]:
+              - button "Column selector" [ref=e403] [cursor=pointer]:
+                - img [ref=e404]
+          - generic [ref=e409]: No search results found.
+  - alert [ref=e411]:
+    - generic [ref=e412]: Loading...

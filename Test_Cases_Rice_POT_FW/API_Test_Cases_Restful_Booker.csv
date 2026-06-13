@@ -1,0 +1,391 @@
+Scenario TID,TestCase Description,PreCondition,TestSteps,Expected Result,Actual Result,Steps to Execute,Status,Executed QA Name,Misc (Comments),Priority,Is Automated,
+1,Verify that the API returns HTTP 201 for ping health check (Positive),API endpoint is accessible,"1. Open Postman
+2. Navigate to Add New Request
+3. Enter URL: https://restful-booker.herokuapp.com/ping
+4. Select GET
+5. Click Send
+6. Verify status code in response","1. Successful request sent
+2. Response status code is 201",,"1. Open Postman
+2. Navigate to Add New Request
+3. Enter URL: https://restful-booker.herokuapp.com/ping
+4. Select GET
+5. Click Send
+6. Verify status code in response",Not Executed,Abhishek Bisht,,High,No,
+2,Verify ping endpoint with incorrect HTTP method (POST),API endpoint is accessible,"1. Enter URL: https://restful-booker.herokuapp.com/ping
+2. Select POST method
+3. Click Send","1. Successful request sent
+2. Response status code is 404 Not Found",,"1. Enter URL: https://restful-booker.herokuapp.com/ping
+2. Select POST method
+3. Click Send",Not Executed,Abhishek Bisht,,Medium,No,
+3,Verify CreateToken with valid credentials (admin/password123),API is accessible,"1. Enter URL: https://restful-booker.herokuapp.com/auth
+2. Select POST
+3. Add Body: {""username"": ""admin"", ""password"": ""password123""}
+4. Send request","1. Status Code 200 OK
+2. Response body contains 'token' string",,"1. Enter URL: https://restful-booker.herokuapp.com/auth
+2. Select POST
+3. Add Body: {""username"": ""admin"", ""password"": ""password123""}
+4. Send request",Not Executed,Abhishek Bisht,,High,No,
+4,Verify CreateToken with invalid username,API is accessible,"1. Enter URL: .../auth
+2. Select POST
+3. Add Body: {""username"": ""invalid"", ""password"": ""password123""}
+4. Send","1. Status Code 200 OK
+2. Response body contains reason 'Bad credentials'",,"1. Enter URL: .../auth
+2. Select POST
+3. Add Body: {""username"": ""invalid"", ""password"": ""password123""}
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+5,Verify CreateToken with incorrect password,API is accessible,"1. Enter URL: .../auth
+2. Select POST
+3. Add Body: {""username"": ""admin"", ""password"": ""wrong""}
+4. Send","1. Status Code 200 OK
+2. Response body states 'Bad credentials'",,"1. Enter URL: .../auth
+2. Select POST
+3. Add Body: {""username"": ""admin"", ""password"": ""wrong""}
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+6,Verify CreateToken with empty username,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": """", ""password"": ""password123""}
+4. Send","1. Status Code 200
+2. Reason 'Bad credentials'",,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": """", ""password"": ""password123""}
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+7,Verify CreateToken with empty password,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": ""admin"", ""password"": """"}
+4. Send","1. Status Code 200
+2. Reason 'Bad credentials'",,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": ""admin"", ""password"": """"}
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+8,Verify CreateToken with missing username field,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Body: {""password"": ""password123""}
+4. Send",1. Status code 200 Bad credentials or 400,,"1. Enter URL: .../auth
+2. POST
+3. Body: {""password"": ""password123""}
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+9,Verify CreateToken with missing password field,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": ""admin""}
+4. Send",1. Status code 200 Bad credentials or 400,,"1. Enter URL: .../auth
+2. POST
+3. Body: {""username"": ""admin""}
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+10,Verify CreateToken with empty JSON payload,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Add Body: {}
+4. Send",1. Status code 200 Bad credentials or 400,,"1. Enter URL: .../auth
+2. POST
+3. Add Body: {}
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+11,Verify CreateToken with incorrect content-type,API is accessible,"1. Enter URL: .../auth
+2. POST
+3. Set Header Content-Type to text/plain
+4. Body: valid json
+5. Send",1. Status code 400 or 415,,"1. Enter URL: .../auth
+2. POST
+3. Set Header Content-Type to text/plain
+4. Body: valid json
+5. Send",Not Executed,Abhishek Bisht,,Low,No,
+12,Verify CreateToken with GET method,API is accessible,"1. Enter URL: .../auth
+2. GET
+3. Send",1. Status Code 404 or 405,,"1. Enter URL: .../auth
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Low,No,
+13,Verify GetBookingIds returns all bookings,Bookings exist,"1. URL: .../booking
+2. GET
+3. Send Request","1. Status Code 200 OK
+2. Array of objects containing 'bookingid'",,"1. URL: .../booking
+2. GET
+3. Send Request",Not Executed,Abhishek Bisht,,High,No,
+14,Verify GetBookingIds filter by valid firstname,Bookings exist,"1. URL: .../booking?firstname=Jim
+2. GET
+3. Send","1. Status Code 200 OK
+2. Array contains only matching bookingids",,"1. URL: .../booking?firstname=Jim
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,High,No,
+15,Verify GetBookingIds filter by valid lastname,Bookings exist,"1. URL: .../booking?lastname=Brown
+2. GET
+3. Send","1. Status Code 200 OK
+2. Array contains only matching bookingids",,"1. URL: .../booking?lastname=Brown
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,High,No,
+16,Verify GetBookingIds filter by non-existent firstname,Bookings exist,"1. URL: .../booking?firstname=NonExistent123
+2. GET
+3. Send","1. Status Code 200 OK
+2. Empty array []",,"1. URL: .../booking?firstname=NonExistent123
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Medium,No,
+17,Verify GetBookingIds filter by valid checkin date,Bookings exist,"1. URL: .../booking?checkin=2018-01-01
+2. GET
+3. Send",1. Status Code 200 OK,,"1. URL: .../booking?checkin=2018-01-01
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,High,No,
+18,Verify GetBookingIds filter by valid checkout date,Bookings exist,"1. URL: .../booking?checkout=2019-01-01
+2. GET
+3. Send",1. Status Code 200 OK,,"1. URL: .../booking?checkout=2019-01-01
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,High,No,
+19,Verify GetBookingIds filter with checkin > checkout,Bookings exist,"1. URL: .../booking?checkin=2024-01-01&checkout=2023-01-01
+2. GET
+3. Send",1. Status Code 400 or empty array,,"1. URL: .../booking?checkin=2024-01-01&checkout=2023-01-01
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Medium,No,
+20,Verify GetBookingIds with exact matched double param,Bookings exist,"1. URL: .../booking?firstname=Jim&lastname=Brown
+2. GET
+3. Send",1. Status Code 200 OK,,"1. URL: .../booking?firstname=Jim&lastname=Brown
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Medium,No,
+21,Verify GetBooking for valid ID,Valid ID known,"1. URL: .../booking/1
+2. Header Accept: application/json
+3. GET
+4. Send","1. Status Code 200 OK
+2. Response matches booking schema",,"1. URL: .../booking/1
+2. Header Accept: application/json
+3. GET
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+22,Verify GetBooking fetch XML response,Valid ID known,"1. URL: .../booking/1
+2. Header Accept: application/xml
+3. GET
+4. Send","1. Status Code 200 OK
+2. Response in XML",,"1. URL: .../booking/1
+2. Header Accept: application/xml
+3. GET
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+23,Verify GetBooking for non-existent ID,API accessible,"1. URL: .../booking/999999
+2. GET
+3. Send",1. Status Code 404 Not Found,,"1. URL: .../booking/999999
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,High,No,
+24,Verify GetBooking for string ID format,API accessible,"1. URL: .../booking/abcde
+2. GET
+3. Send",1. Status Code 404 Not Found,,"1. URL: .../booking/abcde
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Medium,No,
+25,Verify GetBooking with missing ID param,API accessible,"1. URL: .../booking/
+2. GET
+3. Send",1. Redirects or returns GetBookingIds (200 JSON Array),,"1. URL: .../booking/
+2. GET
+3. Send",Not Executed,Abhishek Bisht,,Low,No,
+26,Verify CreateBooking with all valid payload fields,API accessible,"1. URL: .../booking
+2. POST
+3. Valid JSON with firstname, lastname, prices, dates, additionalneeds
+4. Content-Type: application/json
+5. Send","1. Status Code 200 OK
+2. Returns 'bookingid'",,"1. URL: .../booking
+2. POST
+3. Valid JSON with firstname, lastname, prices, dates, additionalneeds
+4. Content-Type: application/json
+5. Send",Not Executed,Abhishek Bisht,,High,No,
+27,Verify CreateBooking omitting optional additionalneeds,API accessible,"1. URL: .../booking
+2. POST
+3. Payload without 'additionalneeds'
+4. Send",1. Status Code 200 OK,,"1. URL: .../booking
+2. POST
+3. Payload without 'additionalneeds'
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+28,Verify CreateBooking missing firstname field,API accessible,"1. URL: .../booking
+2. POST
+3. Payload missing 'firstname'
+4. Send",1. Status Code 400 Bad Request or 500,,"1. URL: .../booking
+2. POST
+3. Payload missing 'firstname'
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+29,Verify CreateBooking missing lastname field,API accessible,"1. URL: .../booking
+2. POST
+3. Payload missing 'lastname'
+4. Send",1. Status Code 400 or 500,,"1. URL: .../booking
+2. POST
+3. Payload missing 'lastname'
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+30,Verify CreateBooking missing totalprice field,API accessible,"1. URL: .../booking
+2. POST
+3. Payload without totalprice
+4. Send",1. Status Code 400 or 500,,"1. URL: .../booking
+2. POST
+3. Payload without totalprice
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+31,Verify CreateBooking missing checkin date,API accessible,"1. URL: .../booking
+2. POST
+3. Payload minus bookingdates.checkin
+4. Send",1. Status Code 400 or 500,,"1. URL: .../booking
+2. POST
+3. Payload minus bookingdates.checkin
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+32,Verify CreateBooking negative totalprice,API accessible,"1. URL: .../booking
+2. POST
+3. Payload totalprice=-100
+4. Send",1. Status Code 400,,"1. URL: .../booking
+2. POST
+3. Payload totalprice=-100
+4. Send",Not Executed,Abhishek Bisht,,Low,No,
+33,Verify CreateBooking string totalprice,API accessible,"1. URL: .../booking
+2. POST
+3. Payload totalprice='111'
+4. Send",1. Status Code 400 or cast successful,,"1. URL: .../booking
+2. POST
+3. Payload totalprice='111'
+4. Send",Not Executed,Abhishek Bisht,,Low,No,
+34,Verify CreateBooking checkin > checkout,API accessible,"1. URL: .../booking
+2. POST
+3. Payload checkout before checkin
+4. Send",1. Status Code 400,,"1. URL: .../booking
+2. POST
+3. Payload checkout before checkin
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+35,Verify CreateBooking with malformed JSON,API accessible,"1. URL: .../booking
+2. POST
+3. Body missing brackets
+4. Send",1. Status Code 400,,"1. URL: .../booking
+2. POST
+3. Body missing brackets
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+36,Verify UpdateBooking valid token & payload,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie: token=<valid>
+4. Valid payload
+5. Send","1. Status Code 200 OK
+2. Updated matching payload",,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie: token=<valid>
+4. Valid payload
+5. Send",Not Executed,Abhishek Bisht,,High,No
+37,Verify UpdateBooking with Basic Auth,ID exists,"1. URL: .../booking/{id}
+2. PUT
+3. Header: Authorization Basic
+4. Valid payload
+5. Send",1. Status Code 200 OK,,"1. URL: .../booking/{id}
+2. PUT
+3. Header: Authorization Basic
+4. Valid payload
+5. Send",Not Executed,Abhishek Bisht,,High,No,
+38,Verify UpdateBooking missing token/auth,ID exists,"1. URL: .../booking/{id}
+2. PUT
+3. No Auth Header
+4. Payload
+5. Send",1. Status Code 403 Forbidden,,"1. URL: .../booking/{id}
+2. PUT
+3. No Auth Header
+4. Payload
+5. Send",Not Executed,Abhishek Bisht,,High,No,
+39,Verify UpdateBooking invalid token,ID exists,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie: token=abc
+4. Send",1. Status Code 403 Forbidden,,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie: token=abc
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+40,Verify UpdateBooking invalid ID,Token valid,"1. URL: .../booking/999999
+2. PUT
+3. Cookie: token=<valid>
+4. Send",1. Status Code 404 or 405,,"1. URL: .../booking/999999
+2. PUT
+3. Cookie: token=<valid>
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+41,Verify UpdateBooking missing mandatory payload field,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie valid
+4. Payload missing firstname
+5. Send",1. Status Code 400,,"1. URL: .../booking/{id}
+2. PUT
+3. Cookie valid
+4. Payload missing firstname
+5. Send",Not Executed,Abhishek Bisht,,Medium,No
+42,Verify PartialUpdateBooking valid firstname,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""firstname"":""James""}
+5. Send","1. Status Code 200 OK
+2. Firstname changed, rest intact",,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""firstname"":""James""}
+5. Send",Not Executed,Abhishek Bisht,,High,No
+43,Verify PartialUpdateBooking valid multiple fields,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""firstname"":""John"",""totalprice"":500}
+5. Send",1. Status Code 200 OK,,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""firstname"":""John"",""totalprice"":500}
+5. Send",Not Executed,Abhishek Bisht,,Medium,No
+44,Verify PartialUpdateBooking nested field,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""bookingdates"":{""checkin"":""2030-01-01""}}
+5. Send",1. Status Code 200 OK,,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. Payload: {""bookingdates"":{""checkin"":""2030-01-01""}}
+5. Send",Not Executed,Abhishek Bisht,,Medium,No
+45,Verify PartialUpdateBooking no auth,ID exists,"1. URL: .../booking/{id}
+2. PATCH
+3. No Auth
+4. Payload
+5. Send",1. Status Code 403 Forbidden,,"1. URL: .../booking/{id}
+2. PATCH
+3. No Auth
+4. Payload
+5. Send",Not Executed,Abhishek Bisht,,High,No,
+46,Verify PartialUpdateBooking invalid ID,Token valid,"1. URL: .../booking/999999
+2. PATCH
+3. Cookie valid
+4. Payload
+5. Send",1. Status Code 404 or 405,,"1. URL: .../booking/999999
+2. PATCH
+3. Cookie valid
+4. Payload
+5. Send",Not Executed,Abhishek Bisht,,Medium,No,
+47,Verify PartialUpdateBooking incorrect data type,Token valid, ID exists,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. {""totalprice"":""text""}
+5. Send",1. Status Code 400,,"1. URL: .../booking/{id}
+2. PATCH
+3. Cookie valid
+4. {""totalprice"":""text""}
+5. Send",Not Executed,Abhishek Bisht,,Low,No
+48,Verify DeleteBooking works perfectly,Token valid, ID exists,"1. URL: .../booking/{id}
+2. DELETE
+3. Cookie valid
+4. Send","1. Status Code 201 Created
+2. Booking deleted",,"1. URL: .../booking/{id}
+2. DELETE
+3. Cookie valid
+4. Send",Not Executed,Abhishek Bisht,,High,No
+49,Verify DeleteBooking Basic Auth,ID exists,"1. URL: .../booking/{id}
+2. DELETE
+3. Basic Auth YWRtaW46...
+4. Send",1. Status Code 201 Created,,"1. URL: .../booking/{id}
+2. DELETE
+3. Basic Auth YWRtaW46...
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+50,Verify DeleteBooking missing auth,ID exists,"1. URL: .../booking/{id}
+2. DELETE
+3. No auth
+4. Send",1. Status Code 403,,"1. URL: .../booking/{id}
+2. DELETE
+3. No auth
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+51,Verify DeleteBooking invalid auth,ID exists,"1. URL: .../booking/{id}
+2. DELETE
+3. Token invalid
+4. Send",1. Status Code 403,,"1. URL: .../booking/{id}
+2. DELETE
+3. Token invalid
+4. Send",Not Executed,Abhishek Bisht,,High,No,
+52,Verify DeleteBooking non-existent ID,Token valid,"1. URL: .../booking/999999
+2. DELETE
+3. Cookie valid
+4. Send",1. Status Code 405,,"1. URL: .../booking/999999
+2. DELETE
+3. Cookie valid
+4. Send",Not Executed,Abhishek Bisht,,Medium,No,
+53,Verify E2E Automated CI flow,API accessible,"1. Auth CreateToken
+2. Booking Create
+3. Booking Get
+4. Booking Delete",1. Flows consistently with 200/201 responses,,"1. Auth CreateToken
+2. Booking Create
+3. Booking Get
+4. Booking Delete",Not Executed,Abhishek Bisht,,High,Yes,

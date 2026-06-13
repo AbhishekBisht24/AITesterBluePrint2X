@@ -1,0 +1,22 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e6]: Test Generator
+    - button "New Test Suite" [ref=e7] [cursor=pointer]:
+      - img [ref=e8]
+      - text: New Test Suite
+    - generic [ref=e10]:
+      - 'button "Jira: User Authentication" [ref=e11] [cursor=pointer]'
+      - 'button "Jira: Payment Gateway" [ref=e12] [cursor=pointer]'
+      - 'button "Jira: Product Listing API" [ref=e13] [cursor=pointer]'
+    - button "Configurations" [ref=e15] [cursor=pointer]:
+      - img [ref=e16]
+      - text: Configurations
+  - main [ref=e19]:
+    - generic [ref=e20]: OLLAMA (llama3)
+    - generic [ref=e22]:
+      - img [ref=e24]
+      - generic [ref=e28]: Hello! I am your Local LLM Test Generator. Please provide a Jira requirement, and I will strictly generate functional and non-functional test cases for your API and Web applications.
+    - generic [ref=e30]:
+      - textbox "Ask here is here TC for Requirement..." [ref=e31]
+      - button [ref=e32] [cursor=pointer]:
+        - img [ref=e33]

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Bisht - Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2d3436;
+            --secondary: #636e72;
+            --accent: #0984e3;
+            --bg: #ffffff;
+            --sidebar-bg: #f8f9fa;
+            --border: #dfe6e9;
+            --text: #2d3436;
+            --text-light: #636e72;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f2f6;
+            color: var(--text);
+            line-height: 1.5;
+            -webkit-print-color-adjust: exact;
+        }
+
+        .resume-container {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0px auto;
+            background: var(--bg);
+            display: flex;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            body { background: none; margin: 0; }
+            .resume-container { 
+                margin: 0; 
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 32%;
+            background-color: var(--sidebar-bg);
+            padding: 40px 25px;
+            border-right: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .profile-header-sm {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 12px;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .section-title {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            margin-bottom: 15px;
+            margin-top: 30px;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .sidebar-item {
+            margin-bottom: 15px;
+            font-size: 12px;
+        }
+
+        .sidebar-item h4 {
+            font-weight: 600;
+            margin-bottom: 3px;
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+
+        .sidebar-item p {
+            color: var(--text-light);
+            word-break: break-word;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            font-size: 12px;
+            margin-bottom: 6px;
+            padding-left: 15px;
+            position: relative;
+            color: var(--text-light);
+        }
+
+        .skill-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        /* Main Content */
+        .main-content {
+            width: 68%;
+            padding: 50px 40px;
+        }
+
+        header {
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 5px;
+            letter-spacing: -0.5px;
+        }
+
+        header h2 {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .summary {
+            font-size: 13px;
+            color: var(--secondary);
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .experience-item {
+            margin-bottom: 20px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .exp-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .exp-date {
+            font-size: 12px;
+            color: var(--secondary);
+            font-weight: 500;
+        }
+
+        .company-name {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 12px;
+        }
+
+        .project-block {
+            margin-top: 12px;
+            margin-bottom: 15px;
+            border-left: 2px solid #edeff2;
+            padding-left: 15px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 4px;
+        }
+
+        .project-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .project-desc {
+            font-size: 12px;
+            color: var(--secondary);
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        .responsibilities {
+            list-style: none;
+        }
+
+        .responsibilities li {
+            font-size: 12px;
+            color: var(--text-light);
+            margin-bottom: 4px;
+            position: relative;
+            padding-left: 15px;
+            line-height: 1.5;
+        }
+
+        .responsibilities li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-size: 10px;
+        }
+
+        .education-item {
+            margin-bottom: 15px;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .edu-degree {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .edu-school {
+            font-size: 13px;
+            color: var(--accent);
+            margin-top: 2px;
+        }
+
+        .achievements-list {
+            list-style: none;
+        }
+
+        .achievements-list li {
+            font-size: 12px;
+            color: var(--text-light);
+            margin-bottom: 6px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .achievements-list li::before {
+            content: "🏆";
+            position: absolute;
+            left: 0;
+            font-size: 10px;
+        }
+        
+        .section-header-main {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-header-main::after {
+            content: "";
+            flex-grow: 1;
+            height: 1px;
+            background: var(--border);
+            margin-left: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-header-sm">
+                <img src="https://ui-avatars.com/api/?name=Abhishek+Bisht&background=0984e3&color=fff&size=512&rounded=true" alt="Abhishek Bisht" class="profile-img">
+            </div>
+            
+            <div class="section-title">Contact</div>
+            <div class="sidebar-item">
+                <h4>Phone</h4>
+                <p>+91 9997472557</p>
+            </div>
+            <div class="sidebar-item">
+                <h4>Email</h4>
+                <p>abhiji24@gmail.com</p>
+            </div>
+            <div class="sidebar-item">
+                <h4>Location</h4>
+                <p>Delhi, India</p>
+            </div>
+
+            <div class="section-title">Technical Skills</div>
+            <ul class="skill-list">
+                <li>Manual Testing</li>
+                <li>Bug Tracking</li>
+                <li>Test Case Design</li>
+                <li>API Testing</li>
+                <li>Regression Testing</li>
+                <li>Selenium & Playwright</li>
+                <li>Basic Java</li>
+                <li>SQL & Postgres</li>
+                <li>Bugzilla & JIRA</li>
+                <li>Agile & Scrum</li>
+            </ul>
+
+            <div class="section-title">Languages</div>
+            <ul class="skill-list">
+                <li>English (Professional)</li>
+                <li>Hindi (Native)</li>
+            </ul>
+
+            <div class="section-title">Interests</div>
+            <ul class="skill-list">
+                <li>Travelling</li>
+                <li>Listening Music</li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <h1>Abhishek Bisht</h1>
+                <h2>Quality Assurance Engineer</h2>
+            </header>
+
+            <section>
+                <div class="section-header-main">Profile Summary</div>
+                <p class="summary">
+                    ISTQB certified QA professional with 6+ years of experience in manual testing across telecom domain applications. Skilled in designing test cases, executing functional, regression, and integration testing, and ensuring high-quality deliverables. Strong experience in defect tracking, requirement analysis, and end-to-end testing of complex systems.
+                </p>
+            </section>
+
+            <section>
+                <div class="section-header-main">Work Experience</div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <span class="exp-title">Quality Assurance Engineer</span>
+                        <span class="exp-date">Jan 2020 — Present</span>
+                    </div>
+                    <div class="company-name">Infozech Software Private Limited, New Delhi</div>
+                    
+                    <div class="project-block">
+                        <div class="project-header">
+                            <span class="project-name">Project iProject (Telecom Site Mgmt)</span>
+                        </div>
+                        <ul class="responsibilities">
+                            <li>Analyzed requirements and user stories for end-to-end workflow tracking.</li>
+                            <li>Designed comprehensive test scenarios and executed functional/regression tests.</li>
+                            <li>Performed validation across civil/electrical work and RFI checklist modules.</li>
+                            <li>Managed defect lifecycle from reporting to verification and closure.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-block">
+                        <div class="project-header">
+                            <span class="project-name">Project iLease (Lease Operations)</span>
+                        </div>
+                        <ul class="responsibilities">
+                            <li>Validated complete lease lifecycle including landlord and property details.</li>
+                            <li>Prepared detailed test cases for lease agreements and payment processing.</li>
+                            <li>Conducted regression and integration testing to ensure system stability.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-block">
+                        <div class="project-header">
+                            <span class="project-name">Project iAsset (Asset Management)</span>
+                        </div>
+                        <ul class="responsibilities">
+                            <li>Tracked asset allocation, movement, and bulk data uploads for tower assets.</li>
+                            <li>Reviewed business requirements and translated them into test conditions.</li>
+                            <li>Validated Site Information and Asset Movement functionalities.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header-main">Education</div>
+                <div class="education-item">
+                    <div class="edu-header">
+                        <span class="edu-degree">Bachelor of Technology</span>
+                        <span class="exp-date">2013 — 2016</span>
+                    </div>
+                    <div class="edu-school">Dev Bhoomi Institute of Technology, Dehradun</div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header-main">Achievements</div>
+                <ul class="achievements-list">
+                    <li>Awarded "Whale Done" and "Spot Excellence" for outstanding QA contributions.</li>
+                    <li>Recognized for consistent on-time delivery with high-quality standards.</li>
+                </ul>
+            </section>
+
+            <section style="margin-top: 20px;">
+                <div class="section-header-main">Certifications</div>
+                <p style="font-size: 12px; color: var(--text-light); font-weight: 600;">
+                   ISTQB Foundation Level Certificate in Software Testing
+                </p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

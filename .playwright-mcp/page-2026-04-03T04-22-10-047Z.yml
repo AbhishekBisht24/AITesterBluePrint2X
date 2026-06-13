@@ -1,0 +1,44 @@
+- generic [ref=e5]:
+  - generic [ref=e11]:
+    - generic [ref=e15]:
+      - heading [level=1]
+    - generic [ref=e19]:
+      - button [ref=e29] [cursor=pointer]
+      - button [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e48] [cursor=pointer]: Admin MIDC
+        - text: 
+  - generic [ref=e51]:
+    - menu [ref=e57]:
+      - menuitem "Account Overview" [ref=e58] [cursor=pointer]:
+        - generic [ref=e59]: "*"
+        - text: Account Overview
+      - menuitem "Dashboard" [ref=e60] [cursor=pointer]: Dashboard
+      - menuitem "Users Details" [ref=e62] [cursor=pointer]
+      - menuitem "Site Information" [active] [ref=e63] [cursor=pointer]
+      - menuitem "Asset Mgmt" [ref=e64] [cursor=pointer]: Asset Mgmt
+      - menuitem "Asset Movement" [ref=e66] [cursor=pointer]: Asset Movement
+      - menuitem "Settings/ Configure" [ref=e68] [cursor=pointer]: Settings/ Configure
+      - text: ☁    € +   
+    - generic [ref=e187]:
+      - generic [ref=e191]:
+        - button "Home" [ref=e192] [cursor=pointer]
+        - button "/ Site Category" [ref=e193] [cursor=pointer]
+      - generic [ref=e194]:
+        - heading "Select Category" [level=4] [ref=e196]
+        - list [ref=e200]:
+          - listitem [ref=e201]:
+            - button "Scrap" [ref=e207] [cursor=pointer]:
+              - heading "Scrap" [level=4] [ref=e208]
+          - listitem [ref=e209]:
+            - button "Service Center" [ref=e215] [cursor=pointer]:
+              - heading "Service Center" [level=4] [ref=e216]
+          - listitem [ref=e217]:
+            - button "Site" [ref=e223] [cursor=pointer]:
+              - heading "Site" [level=4] [ref=e224]
+          - listitem [ref=e225]:
+            - button "Virtual data" [ref=e231] [cursor=pointer]:
+              - heading "Virtual data" [level=4] [ref=e232]
+          - listitem [ref=e233]:
+            - button "Warehouse" [ref=e239] [cursor=pointer]:
+              - heading "Warehouse" [level=4] [ref=e240]

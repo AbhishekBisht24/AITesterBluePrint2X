@@ -1,0 +1,236 @@
+- generic [ref=e5]:
+  - generic [ref=e11]:
+    - heading "iAsset" [level=1] [ref=e414]
+    - generic [ref=e19]:
+      - button [ref=e29] [cursor=pointer]
+      - button [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e48] [cursor=pointer]: Admin MIDC
+        - text: 
+  - generic [ref=e51]:
+    - menu [ref=e57]:
+      - menuitem "Account Overview" [ref=e58] [cursor=pointer]:
+        - generic [ref=e59]: "*"
+        - text: Account Overview
+      - menuitem "Dashboard" [ref=e60] [cursor=pointer]: Dashboard
+      - menuitem "Users Details" [ref=e62] [cursor=pointer]
+      - menuitem "Site Information" [ref=e63] [cursor=pointer]
+      - menuitem "Asset Mgmt" [ref=e64] [cursor=pointer]: Asset Mgmt
+      - menuitem "Asset Movement" [ref=e66] [cursor=pointer]: Asset Movement
+      - menuitem "Settings/ Configure" [ref=e68] [cursor=pointer]: Settings/ Configure
+      - text: ☁    € +   
+    - generic [ref=e1021]:
+      - generic [ref=e1025]:
+        - button "Home" [ref=e1026] [cursor=pointer]
+        - button "/ Select Category" [ref=e1027] [cursor=pointer]
+        - button "/ Site Information" [ref=e1028] [cursor=pointer]
+        - button "/ Add Site" [ref=e1029] [cursor=pointer]
+      - generic [ref=e1031]:
+        - generic [ref=e1034]:
+          - button "Site Details" [ref=e1036] [cursor=pointer]
+          - button "User Details" [active] [ref=e1038]
+          - button "Operator Details" [ref=e1040]
+          - button "Asset Details" [ref=e1042]
+          - button "Grid Details" [ref=e1044]
+          - button "Additional Details" [ref=e1046]
+          - button "Images & Files" [ref=e1048]
+          - button "Site History" [ref=e1050]
+        - generic [ref=e1053]:
+          - generic [ref=e1055]:
+            - generic [ref=e1056]:
+              - generic [ref=e1057]:
+                - generic [ref=e1062]:
+                  - generic [ref=e1063]: Site ID *
+                  - textbox "Site ID *" [ref=e1064]
+                - generic [ref=e1067]:
+                  - generic [ref=e1068]: Site Name *
+                  - textbox "Site Name *" [ref=e1069]
+              - generic [ref=e1070]:
+                - generic [ref=e1073]:
+                  - generic [ref=e1074]: RFI Date *
+                  - generic [ref=e1075]:
+                    - textbox "RFI Date *" [ref=e1076]:
+                      - /placeholder: dd/mm/yyyy
+                    - button "Show date picker" [ref=e1077] [cursor=pointer]:
+                      - generic [ref=e1078]: 
+                - generic [ref=e1081]:
+                  - generic [ref=e1082]: Site Category *
+                  - application [ref=e1086]:
+                    - generic [ref=e1087]: Site
+                    - combobox "Site Category *" [disabled] [ref=e1089]
+              - generic [ref=e1090]:
+                - generic [ref=e1093]:
+                  - generic [ref=e1094]: Site Load (Kw)
+                  - textbox "Site Load (Kw)" [ref=e1095]
+                - generic [ref=e1098]:
+                  - generic [ref=e1099]: Country *
+                  - application [ref=e1103]:
+                    - generic [ref=e1104]: Philippines
+                    - combobox "Country *" [disabled] [ref=e1106]
+              - generic [ref=e1107]:
+                - generic [ref=e1113]:
+                  - generic [ref=e1114]: Region *
+                  - generic [ref=e1117] [cursor=pointer]:
+                    - application [ref=e1118]:
+                      - combobox "Region *" [ref=e1120]
+                    - generic [ref=e1121]:
+                      - button "Remove" [ref=e1122]:
+                        - img [ref=e1123]
+                      - img [ref=e1126]
+                - generic [ref=e1133]:
+                  - generic [ref=e1134]: Zone *
+                  - generic [ref=e1137] [cursor=pointer]:
+                    - application [ref=e1138]:
+                      - combobox "Zone *" [ref=e1140]
+                    - generic [ref=e1141]:
+                      - button "Remove" [ref=e1142]:
+                        - img [ref=e1143]
+                      - img [ref=e1146]
+              - generic [ref=e1148]:
+                - generic [ref=e1154]:
+                  - generic [ref=e1155]: Area *
+                  - generic [ref=e1158] [cursor=pointer]:
+                    - application [ref=e1159]:
+                      - combobox "Area *" [ref=e1161]
+                    - generic [ref=e1162]:
+                      - button "Remove" [ref=e1163]:
+                        - img [ref=e1164]
+                      - img [ref=e1167]
+                - generic [ref=e1171]:
+                  - generic [ref=e1174]:
+                    - generic [ref=e1175]: Tower Type *
+                    - generic [ref=e1178] [cursor=pointer]:
+                      - application [ref=e1179]:
+                        - combobox "Tower Type *" [ref=e1181]
+                      - generic [ref=e1182]:
+                        - button "Remove" [ref=e1183]:
+                          - img [ref=e1184]
+                        - img [ref=e1187]
+                  - button "+" [ref=e1191] [cursor=pointer]
+              - generic [ref=e1192]:
+                - generic [ref=e1195]:
+                  - generic [ref=e1198]:
+                    - generic [ref=e1199]: Power Vendor *
+                    - generic [ref=e1202] [cursor=pointer]:
+                      - application [ref=e1203]:
+                        - combobox "Power Vendor *" [ref=e1205]
+                      - generic [ref=e1206]:
+                        - button "Remove" [ref=e1207]:
+                          - img [ref=e1208]
+                        - img [ref=e1211]
+                  - button "+" [ref=e1215] [cursor=pointer]
+                - generic [ref=e1218]:
+                  - generic [ref=e1221]:
+                    - generic [ref=e1222]: Area Type *
+                    - generic [ref=e1225] [cursor=pointer]:
+                      - application [ref=e1226]:
+                        - combobox "Area Type *" [ref=e1228]
+                      - generic [ref=e1229]:
+                        - button "Remove" [ref=e1230]:
+                          - img [ref=e1231]
+                        - img [ref=e1234]
+                  - button "+" [ref=e1238] [cursor=pointer]
+              - generic [ref=e1239]:
+                - generic [ref=e1242]:
+                  - generic [ref=e1245]:
+                    - generic [ref=e1246]: O&M Vendor *
+                    - generic [ref=e1249] [cursor=pointer]:
+                      - application [ref=e1250]:
+                        - combobox "O&M Vendor *" [ref=e1252]
+                      - generic [ref=e1253]:
+                        - button "Remove" [ref=e1254]:
+                          - img [ref=e1255]
+                        - img [ref=e1258]
+                  - button "+" [ref=e1262] [cursor=pointer]
+                - generic [ref=e1265]:
+                  - generic [ref=e1268]:
+                    - generic [ref=e1269]: Power Model *
+                    - generic [ref=e1272] [cursor=pointer]:
+                      - application [ref=e1273]:
+                        - combobox "Power Model *" [ref=e1275]
+                      - generic [ref=e1276]:
+                        - button "Remove" [ref=e1277]:
+                          - img [ref=e1278]
+                        - img [ref=e1281]
+                  - button "+" [ref=e1285] [cursor=pointer]
+              - generic [ref=e1286]:
+                - generic [ref=e1289]:
+                  - generic [ref=e1290]: Latitude *
+                  - textbox "Latitude *" [ref=e1291]:
+                    - /placeholder: Enter latitude value Ex.80.22306
+                - generic [ref=e1294]:
+                  - generic [ref=e1297]:
+                    - generic [ref=e1298]: Site Owner *
+                    - generic [ref=e1301] [cursor=pointer]:
+                      - application [ref=e1302]:
+                        - combobox "Site Owner *" [ref=e1304]
+                      - generic [ref=e1305]:
+                        - button "Remove" [ref=e1306]:
+                          - img [ref=e1307]
+                        - img [ref=e1310]
+                  - button "+" [ref=e1314] [cursor=pointer]
+              - generic [ref=e1315]:
+                - generic [ref=e1318]:
+                  - generic [ref=e1319]: Longitude *
+                  - textbox "Longitude *" [ref=e1320]:
+                    - /placeholder: Enter longitude value Ex.13.01841
+                - generic [ref=e1323]:
+                  - generic [ref=e1324]: Effective From *
+                  - generic [ref=e1325]:
+                    - textbox "Effective From *" [ref=e1326]:
+                      - /placeholder: dd/mm/yyyy
+                    - button "Show date picker" [ref=e1327] [cursor=pointer]:
+                      - generic [ref=e1328]: 
+              - generic [ref=e1329]:
+                - generic [ref=e1332]:
+                  - generic [ref=e1333]: Site Code
+                  - textbox "Site Code" [disabled] [ref=e1334]
+                - generic [ref=e1337]:
+                  - generic [ref=e1338]: Effective To
+                  - generic [ref=e1339]:
+                    - textbox "Effective To" [ref=e1340]:
+                      - /placeholder: dd/mm/yyyy
+                    - button "Show date picker" [ref=e1341] [cursor=pointer]:
+                      - generic [ref=e1342]: 
+              - generic [ref=e1343]:
+                - generic [ref=e1346]:
+                  - generic [ref=e1349]:
+                    - generic [ref=e1350]: Site Classification
+                    - generic [ref=e1353] [cursor=pointer]:
+                      - application [ref=e1354]:
+                        - combobox "Site Classification" [ref=e1356]
+                      - generic [ref=e1357]:
+                        - button "Remove" [ref=e1358]:
+                          - img [ref=e1359]
+                        - img [ref=e1362]
+                  - button "+" [ref=e1366] [cursor=pointer]
+                - generic [ref=e1367]:
+                  - generic [ref=e1369]:
+                    - generic [ref=e1372]:
+                      - generic [ref=e1373]: Tranche Details
+                      - generic [ref=e1376] [cursor=pointer]:
+                        - application [ref=e1377]:
+                          - combobox "Tranche Details" [ref=e1379]
+                        - generic [ref=e1380]:
+                          - button "Remove" [ref=e1381]:
+                            - img [ref=e1382]
+                          - img [ref=e1385]
+                    - button "+" [ref=e1389] [cursor=pointer]
+                  - generic [ref=e1391]:
+                    - generic [ref=e1392]: Date of Handover
+                    - generic [ref=e1393]:
+                      - textbox "Date of Handover" [ref=e1394]:
+                        - /placeholder: dd/mm/yyyy
+                      - button "Show date picker" [ref=e1395] [cursor=pointer]:
+                        - generic [ref=e1396]: 
+            - generic [ref=e1398]:
+              - generic [ref=e1401]:
+                - generic [ref=e1402]: Site Address
+                - textbox "Site Address" [ref=e1403]
+              - generic [ref=e1406]:
+                - generic [ref=e1407]: Remarks
+                - textbox "Remarks" [ref=e1408]
+          - generic [ref=e1412]:
+            - generic:
+              - button "Save" [ref=e1413] [cursor=pointer]
+              - button "Cancel" [ref=e1414] [cursor=pointer]

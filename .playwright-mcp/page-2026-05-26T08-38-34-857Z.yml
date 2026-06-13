@@ -1,0 +1,70 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e6]: Test Generator
+    - button "New Test Suite" [ref=e7] [cursor=pointer]:
+      - img [ref=e8]
+      - text: New Test Suite
+    - generic [ref=e10]:
+      - 'button "Jira: User Authentication" [ref=e11] [cursor=pointer]'
+      - 'button "Jira: Payment Gateway" [ref=e12] [cursor=pointer]'
+      - 'button "Jira: Product Listing API" [ref=e13] [cursor=pointer]'
+    - button "Configurations" [active] [ref=e15] [cursor=pointer]:
+      - img [ref=e16]
+      - text: Configurations
+  - main [ref=e19]:
+    - generic [ref=e20]: GROK (llama-3.3-70b-versatile)
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - img [ref=e24]
+        - generic [ref=e28]: Hello! I am your Local LLM Test Generator. Please provide a Jira requirement, and I will strictly generate functional and non-functional test cases for your API and Web applications.
+      - generic [ref=e36]:
+        - img [ref=e38]
+        - generic [ref=e42]: hi
+      - generic [ref=e43]:
+        - img [ref=e45]
+        - generic [ref=e49]: "Error generating tests: Request failed with status code 500"
+      - generic [ref=e50]:
+        - img [ref=e52]
+        - generic [ref=e56]: hi
+      - generic [ref=e57]:
+        - img [ref=e59]
+        - generic [ref=e63]: Hello. I'm ready to help you with extracting user stories, acceptance criteria, and edge cases, and generating comprehensive functional and non-functional test cases for both API and Web Applications in Jira Test Case format. Please provide the Jira requirement.
+      - generic [ref=e64]:
+        - img [ref=e66]
+        - generic [ref=e70]: You have to create test cases for the facebook login page with all positive and negative scenarion in tabular form.
+      - generic [ref=e71]:
+        - img [ref=e73]
+        - generic [ref=e77]: "**Test Cases for Facebook Login Page** ### Positive Test Cases | Test Case ID | Test Case Description | Precondition | Steps | Expected Result | | --- | --- | --- | --- | --- | | FB_LOGIN_001 | Valid username and password | User has a valid Facebook account | 1. Enter valid username and password <br> 2. Click on Log In button | User is logged in successfully and redirected to the Facebook homepage | | FB_LOGIN_002 | Valid email and password | User has a valid Facebook account | 1. Enter valid email and password <br> 2. Click on Log In button | User is logged in successfully and redirected to the Facebook homepage | | FB_LOGIN_003 | Valid phone number and password | User has a valid Facebook account | 1. Enter valid phone number and password <br> 2. Click on Log In button | User is logged in successfully and redirected to the Facebook homepage | | FB_LOGIN_004 | Remember me checkbox | User has a valid Facebook account | 1. Enter valid username and password <br> 2. Check the Remember me checkbox <br> 3. Click on Log In button | User is logged in successfully and remembered for future logins | ### Negative Test Cases | Test Case ID | Test Case Description | Precondition | Steps | Expected Result | | --- | --- | --- | --- | --- | | FB_LOGIN_005 | Invalid username | User has a valid Facebook account | 1. Enter invalid username and valid password <br> 2. Click on Log In button | Error message \"Invalid username or password\" is displayed | | FB_LOGIN_006 | Invalid password | User has a valid Facebook account | 1. Enter valid username and invalid password <br> 2. Click on Log In button | Error message \"Invalid username or password\" is displayed | | FB_LOGIN_007 | Empty username | User has a valid Facebook account | 1. Leave username field empty and enter valid password <br> 2. Click on Log In button | Error message \"Username cannot be empty\" is displayed | | FB_LOGIN_008 | Empty password | User has a valid Facebook account | 1. Enter valid username and leave password field empty <br> 2. Click on Log In button | Error message \"Password cannot be empty\" is displayed | | FB_LOGIN_009 | SQL injection | User has a valid Facebook account | 1. Enter SQL injection code in username or password field <br> 2. Click on Log In button | Error message \"Invalid username or password\" is displayed and SQL injection is prevented | | FB_LOGIN_010 | Cross-site scripting (XSS) | User has a valid Facebook account | 1. Enter XSS code in username or password field <br> 2. Click on Log In button | Error message \"Invalid username or password\" is displayed and XSS is prevented | ### Edge Cases | Test Case ID | Test Case Description | Precondition | Steps | Expected Result | | --- | --- | --- | --- | --- | | FB_LOGIN_011 | Account locked out | User has a valid Facebook account and has exceeded the maximum number of login attempts | 1. Enter valid username and password <br> 2. Click on Log In button | Error message \"Account locked out\" is displayed and user is prompted to reset password | | FB_LOGIN_012 | Account disabled | User has a valid Facebook account but it has been disabled | 1. Enter valid username and password <br> 2. Click on Log In button | Error message \"Account disabled\" is displayed and user is prompted to contact Facebook support | | FB_LOGIN_013 | Password reset | User has a valid Facebook account and has forgotten password | 1. Click on Forgot account link <br> 2. Enter valid username or email or phone number <br> 3. Click on Search button | Password reset link is sent to user's email or phone number | | FB_LOGIN_014 | Browser compatibility | User has a valid Facebook account and is using a different browser | 1. Log in to Facebook using a different browser | Facebook login page is displayed correctly and user is logged in successfully | ### Non-Functional Test Cases | Test Case ID | Test Case Description | Precondition | Steps | Expected Result | | --- | --- | --- | --- | --- | | FB_LOGIN_015 | Performance testing | User has a valid Facebook account | 1. Log in to Facebook using a valid username and password <br> 2. Measure the response time | Response time is less than 2 seconds | | FB_LOGIN_016 | Security testing | User has a valid Facebook account | 1. Log in to Facebook using a valid username and password <br> 2. Check for any security vulnerabilities | No security vulnerabilities are found | | FB_LOGIN_017 | Usability testing | User has a valid Facebook account | 1. Log in to Facebook using a valid username and password <br> 2. Check for any usability issues | No usability issues are found | ### API Test Cases | Test Case ID | Test Case Description | Precondition | Steps | Expected Result | | --- | --- | --- | --- | --- | | FB_LOGIN_018 | API login | User has a valid Facebook account | 1. Send a POST request to the Facebook login API <br> 2. Pass valid username and password in the request body | API returns a successful response with an access token | | FB_LOGIN_019 | API login with invalid credentials | User has a valid Facebook account | 1. Send a POST request to the Facebook login API <br> 2. Pass invalid username and password in the request body | API returns an error response with a 401 status code | | FB_LOGIN_020 | API login with empty credentials | User has a valid Facebook account | 1. Send a POST request to the Facebook login API <br> 2. Pass empty username and password in the request body | API returns an error response with a 400 status code |"
+    - generic [ref=e30]:
+      - textbox "Ask here is here TC for Requirement..." [ref=e31]
+      - button [ref=e32] [cursor=pointer]:
+        - img [ref=e33]
+  - generic [ref=e79]:
+    - generic [ref=e80]:
+      - generic [ref=e81]: Model Configurations
+      - button [ref=e82] [cursor=pointer]:
+        - img [ref=e83]
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]: Active Provider
+        - combobox [ref=e89]:
+          - option "Ollama Setting"
+          - option "Groq Setting" [selected]
+          - option "Open AI API keys"
+          - option "LM Studio"
+          - option "Gemini"
+          - option "Claude"
+      - generic [ref=e90]:
+        - generic [ref=e91]: API Key / Bearer Token
+        - textbox "sk-..." [ref=e92]: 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
+      - generic [ref=e93]:
+        - generic [ref=e94]: Base URL (For local logic)
+        - textbox "http://localhost:11434/v1" [ref=e95]: https://api.groq.com/openai/v1
+      - generic [ref=e96]:
+        - generic [ref=e97]: Model Name
+        - textbox "llama3 / gpt-4" [ref=e98]: llama-3.3-70b-versatile
+    - generic [ref=e99]:
+      - button "Test Connection" [ref=e100] [cursor=pointer]:
+        - img [ref=e101]
+        - text: Test Connection
+      - button "Save Button" [ref=e104] [cursor=pointer]

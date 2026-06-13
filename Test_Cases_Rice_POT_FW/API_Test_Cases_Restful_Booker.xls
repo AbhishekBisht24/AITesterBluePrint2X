@@ -1,0 +1,784 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:x="urn:schemas-microsoft-com:office:excel"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style>
+  th { background-color: #d9d9d9; font-weight: bold; border: 1px solid #000; text-align: center; }
+  td { border: 1px solid #000; vertical-align: top; white-space: pre-wrap; }
+</style>
+<!--[if gte mso 9]><xml>
+ <x:ExcelWorkbook>
+  <x:ExcelWorksheets>
+   <x:ExcelWorksheet>
+    <x:Name>API Test Cases</x:Name>
+    <x:WorksheetOptions>
+     <x:DisplayGridlines/>
+     <x:FitToPage/>
+    </x:WorksheetOptions>
+   </x:ExcelWorksheet>
+  </x:ExcelWorksheets>
+ </x:ExcelWorkbook>
+</xml><![endif]-->
+</head>
+<body>
+  <table>
+    <tr>
+      <th>Scenario TID</th>
+      <th>TestCase Description</th>
+      <th>PreCondition</th>
+      <th>TestSteps</th>
+      <th>Expected Result</th>
+      <th>Actual Result</th>
+      <th>Steps to Execute</th>
+      <th>Status</th>
+      <th>Executed QA Name</th>
+      <th>Misc (Comments)</th>
+      <th>Priority</th>
+      <th>Is Automated</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Verify API returns HTTP 201 for ping health check (Positive)</td>
+      <td>API endpoint is accessible</td>
+      <td>1. Open Postman<br>2. Navigate to Add New Request<br>3. Enter URL: https://restful-booker.herokuapp.com/ping<br>4. Select GET<br>5. Click Send<br>6. Verify status code in response</td>
+      <td>1. Successful request sent<br>2. Response status code is 201</td>
+      <td></td>
+      <td>1. Open Postman<br>2. Navigate to Add New Request<br>3. Enter URL: https://restful-booker.herokuapp.com/ping<br>4. Select GET<br>5. Click Send<br>6. Verify status code in response</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Verify ping endpoint with incorrect HTTP method (POST)</td>
+      <td>API endpoint is accessible</td>
+      <td>1. Enter URL: https://restful-booker.herokuapp.com/ping<br>2. Select POST method<br>3. Click Send</td>
+      <td>1. Successful request sent<br>2. Response status code is 404 or 405 Method Not Allowed</td>
+      <td></td>
+      <td>1. Enter URL: https://restful-booker.herokuapp.com/ping<br>2. Select POST method<br>3. Click Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Verify CreateToken with valid credentials (admin/password123)</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: https://restful-booker.herokuapp.com/auth<br>2. Select POST<br>3. Add Body: {"username": "admin", "password": "password123"}<br>4. Send request</td>
+      <td>1. Status Code 200 OK<br>2. Response body contains 'token' string</td>
+      <td></td>
+      <td>1. Enter URL: https://restful-booker.herokuapp.com/auth<br>2. Select POST<br>3. Add Body: {"username": "admin", "password": "password123"}<br>4. Send request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Verify CreateToken with incorrect username</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. Select POST<br>3. Add Body: {"username": "invalid_user", "password": "password123"}<br>4. Send</td>
+      <td>1. Status Code 200 OK or 401<br>2. Response body contains reason 'Bad credentials'</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. Select POST<br>3. Add Body: {"username": "invalid_user", "password": "password123"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Verify CreateToken with incorrect password</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. Select POST<br>3. Add Body: {"username": "admin", "password": "wrongpass"}<br>4. Send</td>
+      <td>1. Status Code 200 OK (API spec specifics) or 401<br>2. Response body states 'Bad credentials'</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. Select POST<br>3. Add Body: {"username": "admin", "password": "wrongpass"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Verify CreateToken with empty username</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "", "password": "password123"}<br>4. Send</td>
+      <td>1. Status Code 200 or 400<br>2. Reason 'Bad credentials'</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "", "password": "password123"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Verify CreateToken with empty password</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "admin", "password": ""}<br>4. Send</td>
+      <td>1. Status Code 200 or 400<br>2. Reason 'Bad credentials'</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "admin", "password": ""}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Verify CreateToken without username field</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"password": "password123"}<br>4. Send</td>
+      <td>1. Status code 400 Bad Request or Bad credentials</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"password": "password123"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Verify CreateToken without password field</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "admin"}<br>4. Send</td>
+      <td>1. Status code 400 Bad Request or Bad credentials</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {"username": "admin"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>Verify CreateToken with empty JSON payload</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {}<br>4. Send</td>
+      <td>1. Status code 400 Bad Request or Bad credentials</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Add Body: {}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Verify CreateToken with incorrect content-type header</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Set Content-Type to text/plain<br>4. Body: {"username":"admin","password":"password123"}<br>5. Send</td>
+      <td>1. Status code 400 or 415 Unsupported Media Type</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. POST<br>3. Set Content-Type to text/plain<br>4. Body: {"username":"admin","password":"password123"}<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Verify CreateToken with GET method</td>
+      <td>API is accessible</td>
+      <td>1. Enter URL: /auth<br>2. Set method to GET<br>3. Send Request</td>
+      <td>1. Status Code 404/405</td>
+      <td></td>
+      <td>1. Enter URL: /auth<br>2. Set method to GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Verify GetBookingIds returns all bookings</td>
+      <td>API accessible</td>
+      <td>1. Enter URL: /booking<br>2. Select GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Response is an array of objects containing 'bookingid'</td>
+      <td></td>
+      <td>1. Enter URL: /booking<br>2. Select GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Verify GetBookingIds filter by valid firstname</td>
+      <td>Bookings exist with known firstname</td>
+      <td>1. URL: /booking?firstname=Jim<br>2. Select GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Array contains only matching bookingids</td>
+      <td></td>
+      <td>1. URL: /booking?firstname=Jim<br>2. Select GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Verify GetBookingIds filter by matching firstname and lastname</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?firstname=Jim&lastname=Brown<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Array contains specific matches</td>
+      <td></td>
+      <td>1. URL: /booking?firstname=Jim&lastname=Brown<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Verify GetBookingIds filter by non-existent firstname</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?firstname=NonExistent123<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Response is an empty array []</td>
+      <td></td>
+      <td>1. URL: /booking?firstname=NonExistent123<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Verify GetBookingIds filter by valid checkin date</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?checkin=2018-01-01<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Returned dates &gt;= 2018-01-01</td>
+      <td></td>
+      <td>1. URL: /booking?checkin=2018-01-01<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>Verify GetBookingIds filter by valid checkout date</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?checkout=2019-01-01<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 200 OK<br>2. Returned dates &lt;= 2019-01-01</td>
+      <td></td>
+      <td>1. URL: /booking?checkout=2019-01-01<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>Verify GetBookingIds filter with invalid date format</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?checkin=01-01-2018<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 400 Bad Request or ignored</td>
+      <td></td>
+      <td>1. URL: /booking?checkin=01-01-2018<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>Verify GetBookingIds checkin &gt; checkout date</td>
+      <td>Bookings exist</td>
+      <td>1. URL: /booking?checkin=2024-01-01&checkout=2023-01-01<br>2. GET<br>3. Send Request</td>
+      <td>1. Status Code 400 Bad Request or empty array []</td>
+      <td></td>
+      <td>1. URL: /booking?checkin=2024-01-01&checkout=2023-01-01<br>2. GET<br>3. Send Request</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>Verify GetBooking details for valid ID</td>
+      <td>Valid Booking ID is known</td>
+      <td>1. URL: /booking/1<br>2. Header Accept: application/json<br>3. GET method<br>4. Send</td>
+      <td>1. Status Code 200 OK<br>2. Response matches booking schema</td>
+      <td></td>
+      <td>1. URL: /booking/1<br>2. Header Accept: application/json<br>3. GET method<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>Verify GetBooking fetch XML response</td>
+      <td>Valid Booking ID is known</td>
+      <td>1. URL: /booking/1<br>2. Set Accept header to application/xml<br>3. GET method<br>4. Send</td>
+      <td>1. Status Code 200 OK<br>2. Response body is in XML format</td>
+      <td></td>
+      <td>1. URL: /booking/1<br>2. Set Accept header to application/xml<br>3. GET method<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>Verify GetBooking with invalid non-existent ID</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking/999999<br>2. GET method<br>3. Send</td>
+      <td>1. Status Code 404 Not Found</td>
+      <td></td>
+      <td>1. URL: /booking/999999<br>2. GET method<br>3. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>24</td>
+      <td>Verify GetBooking with string ID instead of numeric</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking/abcde<br>2. GET method<br>3. Send</td>
+      <td>1. Status Code 404 Not Found or 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking/abcde<br>2. GET method<br>3. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>Verify GetBooking with missing ID</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking/<br>2. GET method<br>3. Send</td>
+      <td>1. Same as GetBookingIds (Status 200 Array) or 404</td>
+      <td></td>
+      <td>1. URL: /booking/<br>2. GET method<br>3. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>26</td>
+      <td>Verify CreateBooking with all valid fields</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Add full complete payload<br>4. Send</td>
+      <td>1. Status Code 200 OK<br>2. Returns 'bookingid' and 'booking' object</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Add full complete payload<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>27</td>
+      <td>Verify CreateBooking omitting optional additionalneeds</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Valid JSON without additionalneeds<br>4. Send</td>
+      <td>1. Status Code 200 OK<br>2. Booking created</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Valid JSON without additionalneeds<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>28</td>
+      <td>Verify CreateBooking missing firstname</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. JSON missing firstname<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request or 500</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. JSON missing firstname<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>29</td>
+      <td>Verify CreateBooking missing 'bookingdates' entirely</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Missing 'bookingdates' Object<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request or 500</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Missing 'bookingdates' Object<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>Verify CreateBooking missing checkin date</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Missing bookingdates.checkin<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request or 500</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Missing bookingdates.checkin<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>31</td>
+      <td>Verify CreateBooking with negative totalprice</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Payload totalprice=-500<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request or Business Logic Error</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Payload totalprice=-500<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>32</td>
+      <td>Verify CreateBooking string totalprice</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Payload totalprice='111'<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Payload totalprice='111'<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>33</td>
+      <td>Verify CreateBooking checkin date AFTER checkout date</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. checkout before checkin<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. checkout before checkin<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>34</td>
+      <td>Verify CreateBooking empty JSON Object {}</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Body: {}<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request or 500</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Body: {}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>35</td>
+      <td>Verify CreateBooking malformed JSON</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Malformed JSON with wrong commas/brackets<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking<br>2. POST method<br>3. Malformed JSON with wrong commas/brackets<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>36</td>
+      <td>Verify UpdateBooking overrides record fully (Valid)</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=VALUE<br>4. Full Payload<br>5. Send</td>
+      <td>1. Status Code 200 OK<br>2. Updated JSON matches payload</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=VALUE<br>4. Full Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>37</td>
+      <td>Verify UpdateBooking using Basic Auth</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Authorization: Basic<br>4. Payload<br>5. Send</td>
+      <td>1. Status Code 200 OK</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Authorization: Basic<br>4. Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>38</td>
+      <td>Verify UpdateBooking without Auth headers</td>
+      <td>API accessible</td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. No Auth headers<br>4. Payload<br>5. Send</td>
+      <td>1. Status Code 403 Forbidden</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. No Auth headers<br>4. Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>39</td>
+      <td>Verify UpdateBooking with expired Auth token</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=INVALID<br>4. Payload<br>5. Send</td>
+      <td>1. Status Code 403 Forbidden</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=INVALID<br>4. Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>40</td>
+      <td>Verify UpdateBooking on non-existent ID</td>
+      <td>Valid Token</td>
+      <td>1. URL: /booking/999999<br>2. PUT method<br>3. Cookie: token=VALID<br>4. Payload<br>5. Send</td>
+      <td>1. Status Code 404 or 405</td>
+      <td></td>
+      <td>1. URL: /booking/999999<br>2. PUT method<br>3. Cookie: token=VALID<br>4. Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>41</td>
+      <td>Verify UpdateBooking missing mandatory fields</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=VALID<br>4. Payload missing firstname<br>5. Send</td>
+      <td>1. Status Code 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PUT method<br>3. Cookie: token=VALID<br>4. Payload missing firstname<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>42</td>
+      <td>Verify PartialUpdateBooking (PATCH) firstname</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Cookie: token=VALID<br>4. Payload: {"firstname": "James"}<br>5. Send</td>
+      <td>1. Status Code 200 OK<br>2. Firstname is updated</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Cookie: token=VALID<br>4. Payload: {"firstname": "James"}<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>43</td>
+      <td>Verify PartialUpdateBooking multiple fields</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"firstname": "James", "totalprice": 900}<br>4. Send</td>
+      <td>1. Status Code 200 OK</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"firstname": "James", "totalprice": 900}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>44</td>
+      <td>Verify PartialUpdateBooking nested field (checkin)</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"bookingdates": {"checkin": "2024-06-01"}}<br>4. Send</td>
+      <td>1. Status Code 200 OK</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"bookingdates": {"checkin": "2024-06-01"}}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>45</td>
+      <td>Verify PartialUpdateBooking without auth</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. No Auth Header<br>4. Valid Payload<br>5. Send</td>
+      <td>1. Status Code 403 Forbidden</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. No Auth Header<br>4. Valid Payload<br>5. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>46</td>
+      <td>Verify PartialUpdateBooking non-existent ID</td>
+      <td>Valid Token</td>
+      <td>1. URL: /booking/999999<br>2. PATCH method<br>3. Valid Payload<br>4. Send</td>
+      <td>1. Status Code 404 or 405</td>
+      <td></td>
+      <td>1. URL: /booking/999999<br>2. PATCH method<br>3. Valid Payload<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>47</td>
+      <td>Verify PartialUpdateBooking with incorrect payload types</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"totalprice": "invalidPrice"}<br>4. Send</td>
+      <td>1. Status Code 400 Bad Request</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. PATCH method<br>3. Payload: {"totalprice": "invalidPrice"}<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Low</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>48</td>
+      <td>Verify DeleteBooking strictly removes the record</td>
+      <td>Valid ID & Token</td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Cookie: token=VALID<br>4. Send<br>5. GET {id}</td>
+      <td>1. DELETE returns 201 Created<br>2. GET returns 404 Not Found</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Cookie: token=VALID<br>4. Send<br>5. GET {id}</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>49</td>
+      <td>Verify DeleteBooking using Basic Auth header</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Auth: Basic YWRtaW46cGFzc3dvcmQxMjM=<br>4. Send</td>
+      <td>1. Status Code 201 Created</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Auth: Basic YWRtaW46cGFzc3dvcmQxMjM=<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>50</td>
+      <td>Verify DeleteBooking missing auth token</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. No Auth header<br>4. Send</td>
+      <td>1. Status Code 403 Forbidden</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. No Auth header<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>51</td>
+      <td>Verify DeleteBooking invalid auth token</td>
+      <td>Valid ID</td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Cookie: token=ABC<br>4. Send</td>
+      <td>1. Status Code 403 Forbidden</td>
+      <td></td>
+      <td>1. URL: /booking/{id}<br>2. DELETE method<br>3. Cookie: token=ABC<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>52</td>
+      <td>Verify DeleteBooking already deleted/non-existent ID</td>
+      <td>Valid Token</td>
+      <td>1. URL: /booking/999999<br>2. DELETE method<br>3. Cookie: token=VALID<br>4. Send</td>
+      <td>1. Status Code 405 Method Not Allowed</td>
+      <td></td>
+      <td>1. URL: /booking/999999<br>2. DELETE method<br>3. Cookie: token=VALID<br>4. Send</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>Medium</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>53</td>
+      <td>Verify full Automated E2E REST execution (CI)</td>
+      <td>API Accessible</td>
+      <td>1. Auth CreateToken<br>2. POST CreateBooking<br>3. GET Booking<br>4. PATCH Booking<br>5. DELETE Booking<br>6. GET Booking (Validate 404)</td>
+      <td>1. Token Issued<br>2. 200 OK<br>3. 200 OK<br>4. 200 OK<br>5. 201 Created<br>6. 404 Not Found</td>
+      <td></td>
+      <td>1. Auth CreateToken<br>2. POST CreateBooking<br>3. GET Booking<br>4. PATCH Booking<br>5. DELETE Booking<br>6. GET Booking (Validate 404)</td>
+      <td>Not Executed</td>
+      <td>Abhishek Bisht</td>
+      <td></td>
+      <td>High</td>
+      <td>Yes</td>
+    </tr>
+  </table>
+</body>
+</html>

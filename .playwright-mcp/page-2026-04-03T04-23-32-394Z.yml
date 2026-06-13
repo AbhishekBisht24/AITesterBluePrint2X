@@ -1,0 +1,694 @@
+- generic [ref=e5]:
+  - generic [ref=e11]:
+    - heading "iAsset" [level=1] [ref=e414]
+    - generic [ref=e19]:
+      - button [active] [ref=e29] [cursor=pointer]
+      - button [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e48] [cursor=pointer]: Admin MIDC
+        - text: 
+  - generic [ref=e51]:
+    - menu [ref=e57]:
+      - menuitem "Account Overview" [ref=e58] [cursor=pointer]:
+        - generic [ref=e59]: "*"
+        - text: Account Overview
+      - menuitem "Dashboard" [ref=e60] [cursor=pointer]: Dashboard
+      - menuitem "Users Details" [ref=e62] [cursor=pointer]
+      - menuitem "Site Information" [ref=e63] [cursor=pointer]
+      - menuitem "Asset Mgmt" [ref=e64] [cursor=pointer]: Asset Mgmt
+      - menuitem "Asset Movement" [ref=e66] [cursor=pointer]: Asset Movement
+      - menuitem "Settings/ Configure" [ref=e68] [cursor=pointer]: Settings/ Configure
+      - text: ☁    € +   
+    - generic [ref=e1420]:
+      - generic [ref=e1423]:
+        - generic [ref=e1425]:
+          - generic [ref=e1428]:
+            - button "Home" [ref=e1429] [cursor=pointer]
+            - button "/ Select Category" [ref=e1430] [cursor=pointer]
+            - button "/ Site Information" [ref=e1431] [cursor=pointer]
+          - generic [ref=e1433]:
+            - button "Search Filters" [ref=e1435] [cursor=pointer]:
+              - generic [ref=e1436]: 
+              - text: Search Filters
+            - button "Add Site" [ref=e1438] [cursor=pointer]:
+              - generic [ref=e1439]: 
+              - text: Add Site
+            - button "Export" [ref=e1443] [cursor=pointer]:
+              - generic [ref=e1444]: 
+              - text: Export
+            - button "Import" [ref=e1448] [cursor=pointer]:
+              - generic [ref=e1449]: 
+              - text: Import
+        - generic [ref=e1451]:
+          - button: 
+          - text:  
+      - generic [ref=e1458]:
+        - generic [ref=e1459]:
+          - generic [ref=e1460]: "Total Sites: 3811"
+          - generic [ref=e1463]:
+            - button "First page":
+              - generic: 
+            - button "Previous page":
+              - generic: 
+            - text: 1 to 20 of 3811
+            - button "Next page" [ref=e1464] [cursor=pointer]:
+              - generic [ref=e1465]: 
+            - button "Next page" [ref=e1466] [cursor=pointer]:
+              - generic [ref=e1467]: 
+        - grid [ref=e1472]:
+          - rowgroup [ref=e1473]:
+            - row "sort Site ID sort Site Name sort Site Code sort Status sort Power Model sort Site Owner sort Power Vendor sort O&M Vendor sort No. Of Operators sort No. Of Users sort OPCO Site ID sort Operator Name Action Column selector" [ref=e1474]:
+              - columnheader "sort Site ID" [ref=e1475]:
+                - button "sort Site ID" [ref=e1477] [cursor=pointer]:
+                  - generic [ref=e1478]: Site ID
+                  - img [ref=e1479]
+              - columnheader "sort Site Name" [ref=e1483]:
+                - button "sort Site Name" [ref=e1485] [cursor=pointer]:
+                  - generic [ref=e1486]: Site Name
+                  - img [ref=e1487]
+              - columnheader "sort Site Code" [ref=e1491]:
+                - button "sort Site Code" [ref=e1493] [cursor=pointer]:
+                  - generic [ref=e1494]: Site Code
+                  - img [ref=e1495]
+              - columnheader "sort Status" [ref=e1499]:
+                - button "sort Status" [ref=e1501] [cursor=pointer]:
+                  - generic [ref=e1502]: Status
+                  - img [ref=e1503]
+              - columnheader "sort Power Model" [ref=e1507]:
+                - button "sort Power Model" [ref=e1509] [cursor=pointer]:
+                  - generic [ref=e1510]: Power Model
+                  - img [ref=e1511]
+              - columnheader "sort Site Owner" [ref=e1515]:
+                - button "sort Site Owner" [ref=e1517] [cursor=pointer]:
+                  - generic [ref=e1518]: Site Owner
+                  - img [ref=e1519]
+              - columnheader "sort Power Vendor" [ref=e1523]:
+                - button "sort Power Vendor" [ref=e1525] [cursor=pointer]:
+                  - generic [ref=e1526]: Power Vendor
+                  - img [ref=e1527]
+              - columnheader "sort O&M Vendor" [ref=e1531]:
+                - button "sort O&M Vendor" [ref=e1533] [cursor=pointer]:
+                  - generic [ref=e1534]: O&M Vendor
+                  - img [ref=e1535]
+              - columnheader "sort No. Of Operators" [ref=e1539]:
+                - button "sort No. Of Operators" [ref=e1541] [cursor=pointer]:
+                  - generic [ref=e1542]: No. Of Operators
+                  - img [ref=e1543]
+              - columnheader "sort No. Of Users" [ref=e1547]:
+                - button "sort No. Of Users" [ref=e1549] [cursor=pointer]:
+                  - generic [ref=e1550]: No. Of Users
+                  - img [ref=e1551]
+              - columnheader "sort OPCO Site ID" [ref=e1555]:
+                - button "sort OPCO Site ID" [ref=e1557] [cursor=pointer]:
+                  - generic [ref=e1558]: OPCO Site ID
+                  - img [ref=e1559]
+              - columnheader "sort Operator Name" [ref=e1563]:
+                - button "sort Operator Name" [ref=e1565] [cursor=pointer]:
+                  - generic [ref=e1566]: Operator Name
+                  - img [ref=e1567]
+              - columnheader "Action" [ref=e1571]:
+                - generic "Action" [ref=e1573]:
+                  - generic [ref=e1574]: Action
+              - columnheader "Column selector" [ref=e1575]:
+                - button "Column selector" [ref=e1577] [cursor=pointer]:
+                  - img [ref=e1578]
+            - row "F01816-B07 BAYOGTAR PHSITMIDF01816B07 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 0 NL61 Globe" [ref=e1580]:
+              - gridcell "F01816-B07" [ref=e1581] [cursor=pointer]:
+                - generic [ref=e1582]: F01816-B07
+              - gridcell "BAYOGTAR" [ref=e1583] [cursor=pointer]:
+                - generic [ref=e1584]: BAYOGTAR
+              - gridcell "PHSITMIDF01816B07" [ref=e1585] [cursor=pointer]:
+                - generic [ref=e1586]: PHSITMIDF01816B07
+              - gridcell "Activate" [ref=e1587] [cursor=pointer]:
+                - generic [ref=e1588]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1589] [cursor=pointer]:
+                - generic [ref=e1590]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1591] [cursor=pointer]:
+                - generic [ref=e1592]: MIDC
+              - gridcell "Saltec" [ref=e1593] [cursor=pointer]:
+                - generic [ref=e1594]: Saltec
+              - gridcell "Ardom" [ref=e1595] [cursor=pointer]:
+                - generic [ref=e1596]: Ardom
+              - gridcell "1" [ref=e1597] [cursor=pointer]:
+                - generic [ref=e1598]: "1"
+              - gridcell "0" [ref=e1599] [cursor=pointer]:
+                - generic [ref=e1600]: "0"
+              - gridcell "NL61" [ref=e1601] [cursor=pointer]:
+                - generic [ref=e1602]: NL61
+              - gridcell "Globe" [ref=e1603] [cursor=pointer]:
+                - generic [ref=e1604]: Globe
+              - gridcell [ref=e1605] [cursor=pointer]:
+                - button [ref=e1607]:
+                  - generic [ref=e1608]: 
+              - gridcell [ref=e1609] [cursor=pointer]
+            - row "F00762-A04 TANDAKUTYOTANAYRZL PHSITMIDF00762A04 Activate M1 - Grid + Battery MIDC Saltec Ardom 1 4 SL3595 Globe" [ref=e1610]:
+              - gridcell "F00762-A04" [ref=e1611] [cursor=pointer]:
+                - generic [ref=e1612]: F00762-A04
+              - gridcell "TANDAKUTYOTANAYRZL" [ref=e1613] [cursor=pointer]:
+                - generic [ref=e1614]: TANDAKUTYOTANAYRZL
+              - gridcell "PHSITMIDF00762A04" [ref=e1615] [cursor=pointer]:
+                - generic [ref=e1616]: PHSITMIDF00762A04
+              - gridcell "Activate" [ref=e1617] [cursor=pointer]:
+                - generic [ref=e1618]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1619] [cursor=pointer]:
+                - generic [ref=e1620]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1621] [cursor=pointer]:
+                - generic [ref=e1622]: MIDC
+              - gridcell "Saltec" [ref=e1623] [cursor=pointer]:
+                - generic [ref=e1624]: Saltec
+              - gridcell "Ardom" [ref=e1625] [cursor=pointer]:
+                - generic [ref=e1626]: Ardom
+              - gridcell "1" [ref=e1627] [cursor=pointer]:
+                - generic [ref=e1628]: "1"
+              - gridcell "4" [ref=e1629] [cursor=pointer]:
+                - generic [ref=e1630]: "4"
+              - gridcell "SL3595" [ref=e1631] [cursor=pointer]:
+                - generic [ref=e1632]: SL3595
+              - gridcell "Globe" [ref=e1633] [cursor=pointer]:
+                - generic [ref=e1634]: Globe
+              - gridcell [ref=e1635] [cursor=pointer]:
+                - button [ref=e1637]:
+                  - generic [ref=e1638]: 
+              - gridcell [ref=e1639] [cursor=pointer]
+            - row "F01721-B07 RIZALAVECARLOSPGSN PHSITMIDF01721B07 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 7 NL3822 Globe" [ref=e1640]:
+              - gridcell "F01721-B07" [ref=e1641] [cursor=pointer]:
+                - generic [ref=e1642]: F01721-B07
+              - gridcell "RIZALAVECARLOSPGSN" [ref=e1643] [cursor=pointer]:
+                - generic [ref=e1644]: RIZALAVECARLOSPGSN
+              - gridcell "PHSITMIDF01721B07" [ref=e1645] [cursor=pointer]:
+                - generic [ref=e1646]: PHSITMIDF01721B07
+              - gridcell "Activate" [ref=e1647] [cursor=pointer]:
+                - generic [ref=e1648]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1649] [cursor=pointer]:
+                - generic [ref=e1650]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1651] [cursor=pointer]:
+                - generic [ref=e1652]: MIDC
+              - gridcell "Saltec" [ref=e1653] [cursor=pointer]:
+                - generic [ref=e1654]: Saltec
+              - gridcell "Ardom" [ref=e1655] [cursor=pointer]:
+                - generic [ref=e1656]: Ardom
+              - gridcell "1" [ref=e1657] [cursor=pointer]:
+                - generic [ref=e1658]: "1"
+              - gridcell "7" [ref=e1659] [cursor=pointer]:
+                - generic [ref=e1660]: "7"
+              - gridcell "NL3822" [ref=e1661] [cursor=pointer]:
+                - generic [ref=e1662]: NL3822
+              - gridcell "Globe" [ref=e1663] [cursor=pointer]:
+                - generic [ref=e1664]: Globe
+              - gridcell [ref=e1665] [cursor=pointer]:
+                - button [ref=e1667]:
+                  - generic [ref=e1668]: 
+              - gridcell [ref=e1669] [cursor=pointer]
+            - row "A00001-A02 PASAY CITY-MERALCO SUBSTATION CBPIA1 PHSITMIDA00001A02 Activate M1 - Grid + Battery MIDC Saltec PowerCity 2 7 G1066, dfd34534 Smart, Globe" [ref=e1670]:
+              - gridcell "A00001-A02" [ref=e1671] [cursor=pointer]:
+                - generic [ref=e1672]: A00001-A02
+              - gridcell "PASAY CITY-MERALCO SUBSTATION CBPIA1" [ref=e1673] [cursor=pointer]:
+                - generic [ref=e1674]: PASAY CITY-MERALCO SUBSTATION CBPIA1
+              - gridcell "PHSITMIDA00001A02" [ref=e1675] [cursor=pointer]:
+                - generic [ref=e1676]: PHSITMIDA00001A02
+              - gridcell "Activate" [ref=e1677] [cursor=pointer]:
+                - generic [ref=e1678]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1679] [cursor=pointer]:
+                - generic [ref=e1680]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1681] [cursor=pointer]:
+                - generic [ref=e1682]: MIDC
+              - gridcell "Saltec" [ref=e1683] [cursor=pointer]:
+                - generic [ref=e1684]: Saltec
+              - gridcell "PowerCity" [ref=e1685] [cursor=pointer]:
+                - generic [ref=e1686]: PowerCity
+              - gridcell "2" [ref=e1687] [cursor=pointer]:
+                - generic [ref=e1688]: "2"
+              - gridcell "7" [ref=e1689] [cursor=pointer]:
+                - generic [ref=e1690]: "7"
+              - gridcell "G1066, dfd34534" [ref=e1691] [cursor=pointer]:
+                - generic [ref=e1692]: G1066, dfd34534
+              - gridcell "Smart, Globe" [ref=e1693] [cursor=pointer]:
+                - generic [ref=e1694]: Smart, Globe
+              - gridcell [ref=e1695] [cursor=pointer]:
+                - button [ref=e1697]:
+                  - generic [ref=e1698]: 
+              - gridcell [ref=e1699] [cursor=pointer]
+            - row "F00856-A04 SANAPEN PHSITMIDF00856A04 Activate M1 - Grid + Battery MIDC Saltec Ardom 1 5 SL519 Globe" [ref=e1700]:
+              - gridcell "F00856-A04" [ref=e1701] [cursor=pointer]:
+                - generic [ref=e1702]: F00856-A04
+              - gridcell "SANAPEN" [ref=e1703] [cursor=pointer]:
+                - generic [ref=e1704]: SANAPEN
+              - gridcell "PHSITMIDF00856A04" [ref=e1705] [cursor=pointer]:
+                - generic [ref=e1706]: PHSITMIDF00856A04
+              - gridcell "Activate" [ref=e1707] [cursor=pointer]:
+                - generic [ref=e1708]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1709] [cursor=pointer]:
+                - generic [ref=e1710]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1711] [cursor=pointer]:
+                - generic [ref=e1712]: MIDC
+              - gridcell "Saltec" [ref=e1713] [cursor=pointer]:
+                - generic [ref=e1714]: Saltec
+              - gridcell "Ardom" [ref=e1715] [cursor=pointer]:
+                - generic [ref=e1716]: Ardom
+              - gridcell "1" [ref=e1717] [cursor=pointer]:
+                - generic [ref=e1718]: "1"
+              - gridcell "5" [ref=e1719] [cursor=pointer]:
+                - generic [ref=e1720]: "5"
+              - gridcell "SL519" [ref=e1721] [cursor=pointer]:
+                - generic [ref=e1722]: SL519
+              - gridcell "Globe" [ref=e1723] [cursor=pointer]:
+                - generic [ref=e1724]: Globe
+              - gridcell [ref=e1725] [cursor=pointer]:
+                - button [ref=e1727]:
+                  - generic [ref=e1728]: 
+              - gridcell [ref=e1729] [cursor=pointer]
+            - row "F01157-B06 CABATACEASTLASAMCAG PHSITMIDF01157B06 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 6 NL2374 Globe" [ref=e1730]:
+              - gridcell "F01157-B06" [ref=e1731] [cursor=pointer]:
+                - generic [ref=e1732]: F01157-B06
+              - gridcell "CABATACEASTLASAMCAG" [ref=e1733] [cursor=pointer]:
+                - generic [ref=e1734]: CABATACEASTLASAMCAG
+              - gridcell "PHSITMIDF01157B06" [ref=e1735] [cursor=pointer]:
+                - generic [ref=e1736]: PHSITMIDF01157B06
+              - gridcell "Activate" [ref=e1737] [cursor=pointer]:
+                - generic [ref=e1738]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1739] [cursor=pointer]:
+                - generic [ref=e1740]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1741] [cursor=pointer]:
+                - generic [ref=e1742]: MIDC
+              - gridcell "Saltec" [ref=e1743] [cursor=pointer]:
+                - generic [ref=e1744]: Saltec
+              - gridcell "Ardom" [ref=e1745] [cursor=pointer]:
+                - generic [ref=e1746]: Ardom
+              - gridcell "1" [ref=e1747] [cursor=pointer]:
+                - generic [ref=e1748]: "1"
+              - gridcell "6" [ref=e1749] [cursor=pointer]:
+                - generic [ref=e1750]: "6"
+              - gridcell "NL2374" [ref=e1751] [cursor=pointer]:
+                - generic [ref=e1752]: NL2374
+              - gridcell "Globe" [ref=e1753] [cursor=pointer]:
+                - generic [ref=e1754]: Globe
+              - gridcell [ref=e1755] [cursor=pointer]:
+                - button [ref=e1757]:
+                  - generic [ref=e1758]: 
+              - gridcell [ref=e1759] [cursor=pointer]
+            - row "F02153-C08 SJOSETAGCVT PHSITMIDF02153C08 Activate M5 - Grid + Battery + DG MIDC Saltec iEng 1 4 SL2730 Globe" [ref=e1760]:
+              - gridcell "F02153-C08" [ref=e1761] [cursor=pointer]:
+                - generic [ref=e1762]: F02153-C08
+              - gridcell "SJOSETAGCVT" [ref=e1763] [cursor=pointer]:
+                - generic [ref=e1764]: SJOSETAGCVT
+              - gridcell "PHSITMIDF02153C08" [ref=e1765] [cursor=pointer]:
+                - generic [ref=e1766]: PHSITMIDF02153C08
+              - gridcell "Activate" [ref=e1767] [cursor=pointer]:
+                - generic [ref=e1768]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1769] [cursor=pointer]:
+                - generic [ref=e1770]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1771] [cursor=pointer]:
+                - generic [ref=e1772]: MIDC
+              - gridcell "Saltec" [ref=e1773] [cursor=pointer]:
+                - generic [ref=e1774]: Saltec
+              - gridcell "iEng" [ref=e1775] [cursor=pointer]:
+                - generic [ref=e1776]: iEng
+              - gridcell "1" [ref=e1777] [cursor=pointer]:
+                - generic [ref=e1778]: "1"
+              - gridcell "4" [ref=e1779] [cursor=pointer]:
+                - generic [ref=e1780]: "4"
+              - gridcell "SL2730" [ref=e1781] [cursor=pointer]:
+                - generic [ref=e1782]: SL2730
+              - gridcell "Globe" [ref=e1783] [cursor=pointer]:
+                - generic [ref=e1784]: Globe
+              - gridcell [ref=e1785] [cursor=pointer]:
+                - button [ref=e1787]:
+                  - generic [ref=e1788]: 
+              - gridcell [ref=e1789] [cursor=pointer]
+            - row "F01537-B05 QUEZONNV PHSITMIDF01537B05 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 5 NL909 Globe" [ref=e1790]:
+              - gridcell "F01537-B05" [ref=e1791] [cursor=pointer]:
+                - generic [ref=e1792]: F01537-B05
+              - gridcell "QUEZONNV" [ref=e1793] [cursor=pointer]:
+                - generic [ref=e1794]: QUEZONNV
+              - gridcell "PHSITMIDF01537B05" [ref=e1795] [cursor=pointer]:
+                - generic [ref=e1796]: PHSITMIDF01537B05
+              - gridcell "Activate" [ref=e1797] [cursor=pointer]:
+                - generic [ref=e1798]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1799] [cursor=pointer]:
+                - generic [ref=e1800]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1801] [cursor=pointer]:
+                - generic [ref=e1802]: MIDC
+              - gridcell "Saltec" [ref=e1803] [cursor=pointer]:
+                - generic [ref=e1804]: Saltec
+              - gridcell "Ardom" [ref=e1805] [cursor=pointer]:
+                - generic [ref=e1806]: Ardom
+              - gridcell "1" [ref=e1807] [cursor=pointer]:
+                - generic [ref=e1808]: "1"
+              - gridcell "5" [ref=e1809] [cursor=pointer]:
+                - generic [ref=e1810]: "5"
+              - gridcell "NL909" [ref=e1811] [cursor=pointer]:
+                - generic [ref=e1812]: NL909
+              - gridcell "Globe" [ref=e1813] [cursor=pointer]:
+                - generic [ref=e1814]: Globe
+              - gridcell [ref=e1815] [cursor=pointer]:
+                - button [ref=e1817]:
+                  - generic [ref=e1818]: 
+              - gridcell [ref=e1819] [cursor=pointer]
+            - row "F01568-B07 LACMITPAM PHSITMIDF01568B07 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 8 NL1716 Globe" [ref=e1820]:
+              - gridcell "F01568-B07" [ref=e1821] [cursor=pointer]:
+                - generic [ref=e1822]: F01568-B07
+              - gridcell "LACMITPAM" [ref=e1823] [cursor=pointer]:
+                - generic [ref=e1824]: LACMITPAM
+              - gridcell "PHSITMIDF01568B07" [ref=e1825] [cursor=pointer]:
+                - generic [ref=e1826]: PHSITMIDF01568B07
+              - gridcell "Activate" [ref=e1827] [cursor=pointer]:
+                - generic [ref=e1828]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1829] [cursor=pointer]:
+                - generic [ref=e1830]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1831] [cursor=pointer]:
+                - generic [ref=e1832]: MIDC
+              - gridcell "Saltec" [ref=e1833] [cursor=pointer]:
+                - generic [ref=e1834]: Saltec
+              - gridcell "Ardom" [ref=e1835] [cursor=pointer]:
+                - generic [ref=e1836]: Ardom
+              - gridcell "1" [ref=e1837] [cursor=pointer]:
+                - generic [ref=e1838]: "1"
+              - gridcell "8" [ref=e1839] [cursor=pointer]:
+                - generic [ref=e1840]: "8"
+              - gridcell "NL1716" [ref=e1841] [cursor=pointer]:
+                - generic [ref=e1842]: NL1716
+              - gridcell "Globe" [ref=e1843] [cursor=pointer]:
+                - generic [ref=e1844]: Globe
+              - gridcell [ref=e1845] [cursor=pointer]:
+                - button [ref=e1847]:
+                  - generic [ref=e1848]: 
+              - gridcell [ref=e1849] [cursor=pointer]
+            - row "F01813-B07 SNCLEMENT PHSITMIDF01813B07 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 12 NL57 Globe" [ref=e1850]:
+              - gridcell "F01813-B07" [ref=e1851] [cursor=pointer]:
+                - generic [ref=e1852]: F01813-B07
+              - gridcell "SNCLEMENT" [ref=e1853] [cursor=pointer]:
+                - generic [ref=e1854]: SNCLEMENT
+              - gridcell "PHSITMIDF01813B07" [ref=e1855] [cursor=pointer]:
+                - generic [ref=e1856]: PHSITMIDF01813B07
+              - gridcell "Activate" [ref=e1857] [cursor=pointer]:
+                - generic [ref=e1858]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1859] [cursor=pointer]:
+                - generic [ref=e1860]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1861] [cursor=pointer]:
+                - generic [ref=e1862]: MIDC
+              - gridcell "Saltec" [ref=e1863] [cursor=pointer]:
+                - generic [ref=e1864]: Saltec
+              - gridcell "Ardom" [ref=e1865] [cursor=pointer]:
+                - generic [ref=e1866]: Ardom
+              - gridcell "1" [ref=e1867] [cursor=pointer]:
+                - generic [ref=e1868]: "1"
+              - gridcell "12" [ref=e1869] [cursor=pointer]:
+                - generic [ref=e1870]: "12"
+              - gridcell "NL57" [ref=e1871] [cursor=pointer]:
+                - generic [ref=e1872]: NL57
+              - gridcell "Globe" [ref=e1873] [cursor=pointer]:
+                - generic [ref=e1874]: Globe
+              - gridcell [ref=e1875] [cursor=pointer]:
+                - button [ref=e1877]:
+                  - generic [ref=e1878]: 
+              - gridcell [ref=e1879] [cursor=pointer]
+            - row "F00397-A01 MLIGAYAOVALCAL PHSITMIDF00397A01 Activate M1 - Grid + Battery MIDC Saltec PowerCity 1 7 NCR6803 Globe" [ref=e1880]:
+              - gridcell "F00397-A01" [ref=e1881] [cursor=pointer]:
+                - generic [ref=e1882]: F00397-A01
+              - gridcell "MLIGAYAOVALCAL" [ref=e1883] [cursor=pointer]:
+                - generic [ref=e1884]: MLIGAYAOVALCAL
+              - gridcell "PHSITMIDF00397A01" [ref=e1885] [cursor=pointer]:
+                - generic [ref=e1886]: PHSITMIDF00397A01
+              - gridcell "Activate" [ref=e1887] [cursor=pointer]:
+                - generic [ref=e1888]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1889] [cursor=pointer]:
+                - generic [ref=e1890]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1891] [cursor=pointer]:
+                - generic [ref=e1892]: MIDC
+              - gridcell "Saltec" [ref=e1893] [cursor=pointer]:
+                - generic [ref=e1894]: Saltec
+              - gridcell "PowerCity" [ref=e1895] [cursor=pointer]:
+                - generic [ref=e1896]: PowerCity
+              - gridcell "1" [ref=e1897] [cursor=pointer]:
+                - generic [ref=e1898]: "1"
+              - gridcell "7" [ref=e1899] [cursor=pointer]:
+                - generic [ref=e1900]: "7"
+              - gridcell "NCR6803" [ref=e1901] [cursor=pointer]:
+                - generic [ref=e1902]: NCR6803
+              - gridcell "Globe" [ref=e1903] [cursor=pointer]:
+                - generic [ref=e1904]: Globe
+              - gridcell [ref=e1905] [cursor=pointer]:
+                - button [ref=e1907]:
+                  - generic [ref=e1908]: 
+              - gridcell [ref=e1909] [cursor=pointer]
+            - row "F02129-C08 TAYABA PHSITMIDF02129C08 Activate M1 - Grid + Battery MIDC Saltec iEng 2 10 SL1068, S2279 Globe, Smart" [ref=e1910]:
+              - gridcell "F02129-C08" [ref=e1911] [cursor=pointer]:
+                - generic [ref=e1912]: F02129-C08
+              - gridcell "TAYABA" [ref=e1913] [cursor=pointer]:
+                - generic [ref=e1914]: TAYABA
+              - gridcell "PHSITMIDF02129C08" [ref=e1915] [cursor=pointer]:
+                - generic [ref=e1916]: PHSITMIDF02129C08
+              - gridcell "Activate" [ref=e1917] [cursor=pointer]:
+                - generic [ref=e1918]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1919] [cursor=pointer]:
+                - generic [ref=e1920]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1921] [cursor=pointer]:
+                - generic [ref=e1922]: MIDC
+              - gridcell "Saltec" [ref=e1923] [cursor=pointer]:
+                - generic [ref=e1924]: Saltec
+              - gridcell "iEng" [ref=e1925] [cursor=pointer]:
+                - generic [ref=e1926]: iEng
+              - gridcell "2" [ref=e1927] [cursor=pointer]:
+                - generic [ref=e1928]: "2"
+              - gridcell "10" [ref=e1929] [cursor=pointer]:
+                - generic [ref=e1930]: "10"
+              - gridcell "SL1068, S2279" [ref=e1931] [cursor=pointer]:
+                - generic [ref=e1932]: SL1068, S2279
+              - gridcell "Globe, Smart" [ref=e1933] [cursor=pointer]:
+                - generic [ref=e1934]: Globe, Smart
+              - gridcell [ref=e1935] [cursor=pointer]:
+                - button [ref=e1937]:
+                  - generic [ref=e1938]: 
+              - gridcell [ref=e1939] [cursor=pointer]
+            - row "F00680-A02 PATRIASTBALUTMLANCR PHSITMIDF00680A02 Activate M1 - Grid + Battery MIDC Saltec PowerCity 1 6 NCR9760 Globe" [ref=e1940]:
+              - gridcell "F00680-A02" [ref=e1941] [cursor=pointer]:
+                - generic [ref=e1942]: F00680-A02
+              - gridcell "PATRIASTBALUTMLANCR" [ref=e1943] [cursor=pointer]:
+                - generic [ref=e1944]: PATRIASTBALUTMLANCR
+              - gridcell "PHSITMIDF00680A02" [ref=e1945] [cursor=pointer]:
+                - generic [ref=e1946]: PHSITMIDF00680A02
+              - gridcell "Activate" [ref=e1947] [cursor=pointer]:
+                - generic [ref=e1948]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e1949] [cursor=pointer]:
+                - generic [ref=e1950]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e1951] [cursor=pointer]:
+                - generic [ref=e1952]: MIDC
+              - gridcell "Saltec" [ref=e1953] [cursor=pointer]:
+                - generic [ref=e1954]: Saltec
+              - gridcell "PowerCity" [ref=e1955] [cursor=pointer]:
+                - generic [ref=e1956]: PowerCity
+              - gridcell "1" [ref=e1957] [cursor=pointer]:
+                - generic [ref=e1958]: "1"
+              - gridcell "6" [ref=e1959] [cursor=pointer]:
+                - generic [ref=e1960]: "6"
+              - gridcell "NCR9760" [ref=e1961] [cursor=pointer]:
+                - generic [ref=e1962]: NCR9760
+              - gridcell "Globe" [ref=e1963] [cursor=pointer]:
+                - generic [ref=e1964]: Globe
+              - gridcell [ref=e1965] [cursor=pointer]:
+                - button [ref=e1967]:
+                  - generic [ref=e1968]: 
+              - gridcell [ref=e1969] [cursor=pointer]
+            - row "F00713-A04 PILILLA PHSITMIDF00713A04 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 9 SL1955 Globe" [ref=e1970]:
+              - gridcell "F00713-A04" [ref=e1971] [cursor=pointer]:
+                - generic [ref=e1972]: F00713-A04
+              - gridcell "PILILLA" [ref=e1973] [cursor=pointer]:
+                - generic [ref=e1974]: PILILLA
+              - gridcell "PHSITMIDF00713A04" [ref=e1975] [cursor=pointer]:
+                - generic [ref=e1976]: PHSITMIDF00713A04
+              - gridcell "Activate" [ref=e1977] [cursor=pointer]:
+                - generic [ref=e1978]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e1979] [cursor=pointer]:
+                - generic [ref=e1980]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e1981] [cursor=pointer]:
+                - generic [ref=e1982]: MIDC
+              - gridcell "Saltec" [ref=e1983] [cursor=pointer]:
+                - generic [ref=e1984]: Saltec
+              - gridcell "Ardom" [ref=e1985] [cursor=pointer]:
+                - generic [ref=e1986]: Ardom
+              - gridcell "1" [ref=e1987] [cursor=pointer]:
+                - generic [ref=e1988]: "1"
+              - gridcell "9" [ref=e1989] [cursor=pointer]:
+                - generic [ref=e1990]: "9"
+              - gridcell "SL1955" [ref=e1991] [cursor=pointer]:
+                - generic [ref=e1992]: SL1955
+              - gridcell "Globe" [ref=e1993] [cursor=pointer]:
+                - generic [ref=e1994]: Globe
+              - gridcell [ref=e1995] [cursor=pointer]:
+                - button [ref=e1997]:
+                  - generic [ref=e1998]: 
+              - gridcell [ref=e1999] [cursor=pointer]
+            - row "F00728-A04 F00728-A04 PHSITMIDF00728A04 Activate M1 - Grid + Battery MIDC Saltec Ardom 1 8 SL2903 Globe" [ref=e2000]:
+              - gridcell "F00728-A04" [ref=e2001] [cursor=pointer]:
+                - generic [ref=e2002]: F00728-A04
+              - gridcell "F00728-A04" [ref=e2003] [cursor=pointer]:
+                - generic [ref=e2004]: F00728-A04
+              - gridcell "PHSITMIDF00728A04" [ref=e2005] [cursor=pointer]:
+                - generic [ref=e2006]: PHSITMIDF00728A04
+              - gridcell "Activate" [ref=e2007] [cursor=pointer]:
+                - generic [ref=e2008]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e2009] [cursor=pointer]:
+                - generic [ref=e2010]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e2011] [cursor=pointer]:
+                - generic [ref=e2012]: MIDC
+              - gridcell "Saltec" [ref=e2013] [cursor=pointer]:
+                - generic [ref=e2014]: Saltec
+              - gridcell "Ardom" [ref=e2015] [cursor=pointer]:
+                - generic [ref=e2016]: Ardom
+              - gridcell "1" [ref=e2017] [cursor=pointer]:
+                - generic [ref=e2018]: "1"
+              - gridcell "8" [ref=e2019] [cursor=pointer]:
+                - generic [ref=e2020]: "8"
+              - gridcell "SL2903" [ref=e2021] [cursor=pointer]:
+                - generic [ref=e2022]: SL2903
+              - gridcell "Globe" [ref=e2023] [cursor=pointer]:
+                - generic [ref=e2024]: Globe
+              - gridcell [ref=e2025] [cursor=pointer]:
+                - button [ref=e2027]:
+                  - generic [ref=e2028]: 
+              - gridcell [ref=e2029] [cursor=pointer]
+            - row "F02311-B07 MANGGAISIDRONE PHSITMIDF02311B07 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 11 NL3171 Globe" [ref=e2030]:
+              - gridcell "F02311-B07" [ref=e2031] [cursor=pointer]:
+                - generic [ref=e2032]: F02311-B07
+              - gridcell "MANGGAISIDRONE" [ref=e2033] [cursor=pointer]:
+                - generic [ref=e2034]: MANGGAISIDRONE
+              - gridcell "PHSITMIDF02311B07" [ref=e2035] [cursor=pointer]:
+                - generic [ref=e2036]: PHSITMIDF02311B07
+              - gridcell "Activate" [ref=e2037] [cursor=pointer]:
+                - generic [ref=e2038]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e2039] [cursor=pointer]:
+                - generic [ref=e2040]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e2041] [cursor=pointer]:
+                - generic [ref=e2042]: MIDC
+              - gridcell "Saltec" [ref=e2043] [cursor=pointer]:
+                - generic [ref=e2044]: Saltec
+              - gridcell "Ardom" [ref=e2045] [cursor=pointer]:
+                - generic [ref=e2046]: Ardom
+              - gridcell "1" [ref=e2047] [cursor=pointer]:
+                - generic [ref=e2048]: "1"
+              - gridcell "11" [ref=e2049] [cursor=pointer]:
+                - generic [ref=e2050]: "11"
+              - gridcell "NL3171" [ref=e2051] [cursor=pointer]:
+                - generic [ref=e2052]: NL3171
+              - gridcell "Globe" [ref=e2053] [cursor=pointer]:
+                - generic [ref=e2054]: Globe
+              - gridcell [ref=e2055] [cursor=pointer]:
+                - button [ref=e2057]:
+                  - generic [ref=e2058]: 
+              - gridcell [ref=e2059] [cursor=pointer]
+            - row "F00800-A04 MHDELPILARTANAYRZL PHSITMIDF00800A04 Activate M1 - Grid + Battery MIDC Saltec Ardom 1 8 SL4538 Globe" [ref=e2060]:
+              - gridcell "F00800-A04" [ref=e2061] [cursor=pointer]:
+                - generic [ref=e2062]: F00800-A04
+              - gridcell "MHDELPILARTANAYRZL" [ref=e2063] [cursor=pointer]:
+                - generic [ref=e2064]: MHDELPILARTANAYRZL
+              - gridcell "PHSITMIDF00800A04" [ref=e2065] [cursor=pointer]:
+                - generic [ref=e2066]: PHSITMIDF00800A04
+              - gridcell "Activate" [ref=e2067] [cursor=pointer]:
+                - generic [ref=e2068]: Activate
+              - gridcell "M1 - Grid + Battery" [ref=e2069] [cursor=pointer]:
+                - generic [ref=e2070]: M1 - Grid + Battery
+              - gridcell "MIDC" [ref=e2071] [cursor=pointer]:
+                - generic [ref=e2072]: MIDC
+              - gridcell "Saltec" [ref=e2073] [cursor=pointer]:
+                - generic [ref=e2074]: Saltec
+              - gridcell "Ardom" [ref=e2075] [cursor=pointer]:
+                - generic [ref=e2076]: Ardom
+              - gridcell "1" [ref=e2077] [cursor=pointer]:
+                - generic [ref=e2078]: "1"
+              - gridcell "8" [ref=e2079] [cursor=pointer]:
+                - generic [ref=e2080]: "8"
+              - gridcell "SL4538" [ref=e2081] [cursor=pointer]:
+                - generic [ref=e2082]: SL4538
+              - gridcell "Globe" [ref=e2083] [cursor=pointer]:
+                - generic [ref=e2084]: Globe
+              - gridcell [ref=e2085] [cursor=pointer]:
+                - button [ref=e2087]:
+                  - generic [ref=e2088]: 
+              - gridcell [ref=e2089] [cursor=pointer]
+            - row "F02243-C08 AGUINALDO PHSITMIDF02243C08 Activate M5 - Grid + Battery + DG MIDC Saltec iEng 1 10 SL848 Globe" [ref=e2090]:
+              - gridcell "F02243-C08" [ref=e2091] [cursor=pointer]:
+                - generic [ref=e2092]: F02243-C08
+              - gridcell "AGUINALDO" [ref=e2093] [cursor=pointer]:
+                - generic [ref=e2094]: AGUINALDO
+              - gridcell "PHSITMIDF02243C08" [ref=e2095] [cursor=pointer]:
+                - generic [ref=e2096]: PHSITMIDF02243C08
+              - gridcell "Activate" [ref=e2097] [cursor=pointer]:
+                - generic [ref=e2098]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e2099] [cursor=pointer]:
+                - generic [ref=e2100]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e2101] [cursor=pointer]:
+                - generic [ref=e2102]: MIDC
+              - gridcell "Saltec" [ref=e2103] [cursor=pointer]:
+                - generic [ref=e2104]: Saltec
+              - gridcell "iEng" [ref=e2105] [cursor=pointer]:
+                - generic [ref=e2106]: iEng
+              - gridcell "1" [ref=e2107] [cursor=pointer]:
+                - generic [ref=e2108]: "1"
+              - gridcell "10" [ref=e2109] [cursor=pointer]:
+                - generic [ref=e2110]: "10"
+              - gridcell "SL848" [ref=e2111] [cursor=pointer]:
+                - generic [ref=e2112]: SL848
+              - gridcell "Globe" [ref=e2113] [cursor=pointer]:
+                - generic [ref=e2114]: Globe
+              - gridcell [ref=e2115] [cursor=pointer]:
+                - button [ref=e2117]:
+                  - generic [ref=e2118]: 
+              - gridcell [ref=e2119] [cursor=pointer]
+            - row "F00882-B06 DILASAGAU PHSITMIDF00882B06 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 2 8 NL1517, N2382 Globe, Smart" [ref=e2120]:
+              - gridcell "F00882-B06" [ref=e2121] [cursor=pointer]:
+                - generic [ref=e2122]: F00882-B06
+              - gridcell "DILASAGAU" [ref=e2123] [cursor=pointer]:
+                - generic [ref=e2124]: DILASAGAU
+              - gridcell "PHSITMIDF00882B06" [ref=e2125] [cursor=pointer]:
+                - generic [ref=e2126]: PHSITMIDF00882B06
+              - gridcell "Activate" [ref=e2127] [cursor=pointer]:
+                - generic [ref=e2128]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e2129] [cursor=pointer]:
+                - generic [ref=e2130]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e2131] [cursor=pointer]:
+                - generic [ref=e2132]: MIDC
+              - gridcell "Saltec" [ref=e2133] [cursor=pointer]:
+                - generic [ref=e2134]: Saltec
+              - gridcell "Ardom" [ref=e2135] [cursor=pointer]:
+                - generic [ref=e2136]: Ardom
+              - gridcell "2" [ref=e2137] [cursor=pointer]:
+                - generic [ref=e2138]: "2"
+              - gridcell "8" [ref=e2139] [cursor=pointer]:
+                - generic [ref=e2140]: "8"
+              - gridcell "NL1517, N2382" [ref=e2141] [cursor=pointer]:
+                - generic [ref=e2142]: NL1517, N2382
+              - gridcell "Globe, Smart" [ref=e2143] [cursor=pointer]:
+                - generic [ref=e2144]: Globe, Smart
+              - gridcell [ref=e2145] [cursor=pointer]:
+                - button [ref=e2147]:
+                  - generic [ref=e2148]: 
+              - gridcell [ref=e2149] [cursor=pointer]
+            - row "F01317-B06 LALAUANANTUMAUIISB PHSITMIDF01317B06 Activate M5 - Grid + Battery + DG MIDC Saltec Ardom 1 7 NL2746 Globe" [ref=e2150]:
+              - gridcell "F01317-B06" [ref=e2151] [cursor=pointer]:
+                - generic [ref=e2152]: F01317-B06
+              - gridcell "LALAUANANTUMAUIISB" [ref=e2153] [cursor=pointer]:
+                - generic [ref=e2154]: LALAUANANTUMAUIISB
+              - gridcell "PHSITMIDF01317B06" [ref=e2155] [cursor=pointer]:
+                - generic [ref=e2156]: PHSITMIDF01317B06
+              - gridcell "Activate" [ref=e2157] [cursor=pointer]:
+                - generic [ref=e2158]: Activate
+              - gridcell "M5 - Grid + Battery + DG" [ref=e2159] [cursor=pointer]:
+                - generic [ref=e2160]: M5 - Grid + Battery + DG
+              - gridcell "MIDC" [ref=e2161] [cursor=pointer]:
+                - generic [ref=e2162]: MIDC
+              - gridcell "Saltec" [ref=e2163] [cursor=pointer]:
+                - generic [ref=e2164]: Saltec
+              - gridcell "Ardom" [ref=e2165] [cursor=pointer]:
+                - generic [ref=e2166]: Ardom
+              - gridcell "1" [ref=e2167] [cursor=pointer]:
+                - generic [ref=e2168]: "1"
+              - gridcell "7" [ref=e2169] [cursor=pointer]:
+                - generic [ref=e2170]: "7"
+              - gridcell "NL2746" [ref=e2171] [cursor=pointer]:
+                - generic [ref=e2172]: NL2746
+              - gridcell "Globe" [ref=e2173] [cursor=pointer]:
+                - generic [ref=e2174]: Globe
+              - gridcell [ref=e2175] [cursor=pointer]:
+                - button [ref=e2177]:
+                  - generic [ref=e2178]: 
+              - gridcell [ref=e2179] [cursor=pointer]

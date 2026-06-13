@@ -1,0 +1,44 @@
+- generic [ref=e5]:
+  - generic [ref=e11]:
+    - generic [ref=e15]:
+      - heading [level=1]
+    - generic [ref=e19]:
+      - button [ref=e29] [cursor=pointer]
+      - button [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e48] [cursor=pointer]: Admin MIDC
+        - text: 
+  - generic [ref=e51]:
+    - menu [ref=e57]:
+      - menuitem "Account Overview" [ref=e58] [cursor=pointer]:
+        - generic [ref=e59]: "*"
+        - text: Account Overview
+      - menuitem "Dashboard" [ref=e60] [cursor=pointer]: Dashboard
+      - menuitem "Users Details" [ref=e62] [cursor=pointer]
+      - menuitem "Site Information" [active] [ref=e63] [cursor=pointer]
+      - menuitem "Asset Mgmt" [ref=e64] [cursor=pointer]: Asset Mgmt
+      - menuitem "Asset Movement" [ref=e66] [cursor=pointer]: Asset Movement
+      - menuitem "Settings/ Configure" [ref=e68] [cursor=pointer]: Settings/ Configure
+      - text: ☁    € +   
+    - generic [ref=e2184]:
+      - generic [ref=e2188]:
+        - button "Home" [ref=e2189] [cursor=pointer]
+        - button "/ Site Category" [ref=e2190] [cursor=pointer]
+      - generic [ref=e2191]:
+        - heading "Select Category" [level=4] [ref=e2193]
+        - list [ref=e2197]:
+          - listitem [ref=e2198]:
+            - button "Scrap" [ref=e2204] [cursor=pointer]:
+              - heading "Scrap" [level=4] [ref=e2205]
+          - listitem [ref=e2206]:
+            - button "Service Center" [ref=e2212] [cursor=pointer]:
+              - heading "Service Center" [level=4] [ref=e2213]
+          - listitem [ref=e2214]:
+            - button "Site" [ref=e2220] [cursor=pointer]:
+              - heading "Site" [level=4] [ref=e2221]
+          - listitem [ref=e2222]:
+            - button "Virtual data" [ref=e2228] [cursor=pointer]:
+              - heading "Virtual data" [level=4] [ref=e2229]
+          - listitem [ref=e2230]:
+            - button "Warehouse" [ref=e2236] [cursor=pointer]:
+              - heading "Warehouse" [level=4] [ref=e2237]
